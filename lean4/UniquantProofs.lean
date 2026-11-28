@@ -38,3 +38,4 @@ import UniquantProofs.Step40_DiagnosticLagAndSeriesIdentity
 import UniquantProofs.Step41_CesiumAndUnits
 import UniquantProofs.Step42_BresenhamAndGreatChart
 import UniquantProofs.Step43_MutualInformationAndBeats
+import UniquantProofs.Step44_SlidingWindowFilter
