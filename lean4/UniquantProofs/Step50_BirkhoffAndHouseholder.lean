@@ -52,7 +52,6 @@ public def deltaNetKeyFactor (β : ℚ) : ℚ :=
 
 /-- Theorem 2: Contractive bound `|1 - β| ≤ 1` for `β ∈ [0, 2]`. -/
 public theorem gated_deltanet_contractive {β : ℚ} (h0 : 0 ≤ β) (h2 : β ≤ 2) :
-
     |deltaNetKeyFactor β| ≤ 1 := by
   unfold deltaNetKeyFactor
   rw [abs_le]
