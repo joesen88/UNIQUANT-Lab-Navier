@@ -43,3 +43,5 @@ import UniquantProofs.Step45_KalmanCycleReset
 import UniquantProofs.Step46_CorrelatedErrorChains
 import UniquantProofs.Step47_NonlinearSensorBias
 import UniquantProofs.Step48_AfterglowKarmaInvariance
+import UniquantProofs.Step49_TransformerNormGeometry
+import UniquantProofs.Step50_BirkhoffAndHouseholder
