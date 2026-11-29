@@ -1,6 +1,6 @@
 
-### 60. Classical Algebra & Geometry Gems: Vieta, Heron–Brahmagupta, Euclid Triples & Vandermonde (`Steps 336–340`)
-* **Steps 336–340 – Classical Algebra & Geometry Gems:** Proves Vieta quadratic root expansion, Heron–Brahmagupta $16A^2$ integer triangle area, Euclid complete Pythagorean triple generation, and the $3\times 3$ Vandermonde determinant factorization (`Step340`, `0 sorry`).
+### 61. Combinatorics, Binomial Cube, Gauss Sum & Live 1512 Benchmark (`Steps 341–345`)
+* **Steps 341–345 & `code/benchmark_1512.py`:** Proves Pascal square differences, binomial cube expansion $(a+b)^3$, Gauss triangular sum induction, and Bézout consecutive coprimality (`Step345`, `0 sorry`, `342 / 342` active modules), accompanied by the 100,000-step live zero-drift benchmark script `code/benchmark_1512.py`.
 
-### 60. Classical Algebra & Geometry Gems: Vieta, Heron–Brahmagupta, Euclid Triples & Vandermonde (`Steps 336–340`)
-* **Steps 336–340 – Classical Algebra & Geometry Gems:** Proves Vieta quadratic root expansion, Heron–Brahmagupta $16A^2$ integer triangle area, Euclid complete Pythagorean triple generation, and the $3\times 3$ Vandermonde determinant factorization (`Step340`, `0 sorry`).
+### 61. Combinatorics, Binomial Cube, Gauss Sum & Live 1512 Benchmark (`Steps 341–345`)
+* **Steps 341–345 & `code/benchmark_1512.py`:** Proves Pascal square differences, binomial cube expansion $(a+b)^3$, Gauss triangular sum induction, and Bézout consecutive coprimality (`Step345`, `0 sorry`, `342 / 342` active modules), accompanied by the 100,000-step live zero-drift benchmark script `code/benchmark_1512.py`.
