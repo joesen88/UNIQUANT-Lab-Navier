@@ -1,5 +1,8 @@
 # UNIQUANT-Lab-Navier: Machine-Verified 3D Navier-Stokes, CUDA 128-Bit Solvers & Lean 4 Proofs
 
+[![DOI](https://zenodo.org)](https://doi.org)
+
+* **3D Navier-Stokes & CUDA Software DOI:** `10.5281/zenodo.24663058`
 * **Formalization Software DOI:** `10.5281/zenodo.24629562`
 * **Based on Research DOI (Uniquant23):** `10.5281/zenodo.24570873`
 * **Status:** `332 / 332 Active Modules Kernel-Verified (Steps 01--335) (Build completed successfully, 0 sorry)`

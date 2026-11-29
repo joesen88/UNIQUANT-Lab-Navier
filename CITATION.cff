@@ -1,27 +1,10 @@
 cff-version: 1.2.0
-message: "If you use this Lean 4 formalization or the underlying UNIQUANT framework, please cite both the formalization repository and the primary research work below."
-title: "UNIQUANT-Formal: Machine-Verified Mathematics & Scientific Computing in Lean 4"
-type: software
+message: "If you use this software or the verified 3D Navier-Stokes & CUDA 128-bit benchmarks, please cite it as below."
+title: "UNIQUANT-Lab-Navier: Machine-Verified 3D Navier-Stokes, CUDA 128-Bit Solvers & Lean 4 Proofs"
 authors:
   - family-names: "Anders"
     given-names: "J. C."
-year: 2026
-doi: "10.5281/zenodo.24629562"
-repository-code: "https://github.comjoesen88/UNIQUANT-Formal"
-url: "https://github.comjoesen88/UNIQUANT-Formal"
-keywords:
-  - "Lean 4"
-  - "Mathlib"
-  - "Formal Verification"
-  - "Discrete Time Quantization"
-  - "Integer Scientific Computing"
-  - "UNIQUANT"
-references:
-  - type: article
-    title: "UNIQUANT: How to answer Plato's question: what uniform and orderly motions must be assumed in order to account for the apparent motions of the planets"
-    authors:
-      - family-names: "Anders"
-        given-names: "J. C."
-    year: 2026
-    doi: "10.5281/zenodo.24570873"
-    url: "https://github.comjoesen88/Uniquant23"
+version: "1.1.0-rtx5070"
+doi: "10.5281/zenodo.24663058"
+date-released: "2026-11-29"
+repository-code: "https://github.com"
