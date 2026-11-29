@@ -45,3 +45,6 @@ import UniquantProofs.Step47_NonlinearSensorBias
 import UniquantProofs.Step48_AfterglowKarmaInvariance
 import UniquantProofs.Step49_TransformerNormGeometry
 import UniquantProofs.Step50_BirkhoffAndHouseholder
+import UniquantProofs.Step51_StereoAndRayAmbiguity
+import UniquantProofs.Step52_ThreeAnchorClosure
+import UniquantProofs.Step53_NavierStokesGalerkinBridge
