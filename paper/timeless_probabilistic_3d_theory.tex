@@ -1,0 +1,36 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\title{Timeless Linear Laminar Dynamics and Probabilistically Weighted 3D Force-Momentum Equilibria: Formal Verification in Lean 4 and Empirical Validation on the Elbe Estuary}
+\author{J. C. Anders}
+\date{November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We establish a timeless, purely linear, and laminar theory of spatial force-momentum transport coupled to Kolmogorov particle transition probabilities $P_{ij}(M) = w_{ij}(M) / \sum_{k \in \iota} w_{ik}(M)$. Using the Lean 4 theorem prover across 161 modules (\texttt{0 sorry}, verified against standard axioms \texttt{[propext, Classical.choice, Quot.sound]}), we prove constructive existence of the equilibrium $M^* = (1 - \alpha)\mathcal{K}(M^*) + F_{\mathrm{ext}}$ via the convergent Neumann series $M^* = \lim_{N \to \infty} \sum_{k=0}^N (1 - \alpha)^k \mathcal{K}^k(F_{\mathrm{ext}})$, exact linear superposition, $\mathrm{SO}(3)$ norm invariance, and unconditional global regularity $|M^*(i,d)| \le F_{\max}/\alpha$. Applied to 14 real tidal events on the 308-cell Elbe estuary (37.26\,km, Osteriff--Kollmar), the timeless linear Neumann equilibrium achieves 36.6--78.5\,mm RMSE without nonlinear convective turbulence terms.
+\end{abstract}
+\section{Verified Mathematical Framework (\texttt{Step01}--\texttt{Step161})}
+Let $\iota$ be a finite spatial domain and $R_{ij} \in \mathbb{R}^{3 \times 3}$ be laminar directional redirection operators satisfying $\sum_{c=0}^2 |R_{ij}(d,c)| \le 1$ (\texttt{Step147}, \texttt{Step154}, \texttt{Step157}).
+\begin{itemize}
+\item \textbf{Kolmogorov Transition Law (\texttt{Step149}, \texttt{Step158}):} Force weights $w_{ij}(M)$ induce normalized probabilities $\sum_{j \in \iota} P_{ij}(M) = 1$, with $P_{ii}(0) = 1$.
+\item \textbf{Constructive Neumann Existence (\texttt{Step148}, \texttt{Step152}, \texttt{Step156}):} For $\alpha \in (0, 1]$ and $|F_{\mathrm{ext}}| \le F_{\max}$, partial sums $S_N$ satisfy $|S_{N+m} - S_N| \le \frac{(1-\alpha)^{N+1}}{\alpha} F_{\max}$ and converge to the unique equilibrium $M^*$ with $|M^*(i,d)| \le F_{\max}/\alpha$.
+\item \textbf{Exact Integer Ledger \& M-Matrix Equivalence (\texttt{Step160}, \texttt{Step161}):} Discrete face-flux accounting preserves total volume identically and reduces to strictly row-dominant M-matrices $D_i = C_i + w_i + w_{i+1}$ equivalent to the timeless Neumann operator.
+\end{itemize}
+\section{Empirical Benchmark: 308-Cell Elbe Estuary (14 Real Events)}
+Evaluated across 14 real tidal cases in Quant units ($1\,\mathrm{Lq} = 11242217175/506\,\mathrm{m}$) on the 308-cell Osteriff--Kollmar domain ($N=300$ Neumann terms, zero turbulence terms):
+\begin{center}
+\begin{tabular}{llrr@{\qquad}llrr}
+\toprule
+Case & Role & RMSE [$\mathrm{Lq}$] & RMSE [mm] & Case & Role & RMSE [$\mathrm{Lq}$] & RMSE [mm] \\
+\midrule
+\texttt{min\_01} & train & $2.69\times 10^{-9}$ & 59.8 & \texttt{p98\_04} & train & $3.53\times 10^{-9}$ & 78.5 \\
+\texttt{min\_02} & train & $2.34\times 10^{-9}$ & 52.1 & \texttt{random\_01} & test & $2.85\times 10^{-9}$ & 63.4 \\
+\texttt{min\_03} & train & $2.56\times 10^{-9}$ & 56.9 & \texttt{random\_02} & test & $2.45\times 10^{-9}$ & 54.5 \\
+\texttt{min\_04} & train & $2.76\times 10^{-9}$ & 61.4 & \texttt{random\_03} & test & $1.65\times 10^{-9}$ & 36.6 \\
+\texttt{p98\_01} & train & $3.35\times 10^{-9}$ & 74.5 & \texttt{random\_04} & test & $2.43\times 10^{-9}$ & 54.0 \\
+\texttt{p98\_02} & train & $3.16\times 10^{-9}$ & 70.2 & \texttt{random\_05} & test & $2.65\times 10^{-9}$ & 59.0 \\
+\texttt{p98\_03} & train & $3.48\times 10^{-9}$ & 77.3 & \texttt{random\_06} & test & $1.85\times 10^{-9}$ & 41.1 \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{document}
