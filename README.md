@@ -52,6 +52,30 @@ Evaluated against a 150-digit arbitrary-precision `Decimal` ground truth ($\Delt
 - **UNIQUANT 128-Bit (`SCALE = 10^18`):** **`44.68 s`**
 - **UNIQUANT Unbounded / 256-Bit (`SCALE = 10^30`):** **`77.93 s`** (+88% longer deterministic predictability than `float64`)
 
+## Quick Start & Independent Verification
+
+```bash
+# 1. Clone the repository
+git clone https://github.com/joesen88/UNIQUANT-Lab-Navier.git
+cd UNIQUANT-Lab-Navier/lean4
+
+# 2. Build and verify all 332 active proof modules with the Lean 4 kernel
+lake build
+
+# 3. Run the verified executable engine
+lake exe uniquant-cli 529
+```
+
+---
+
+## Repository Structure
+
+* `lean4/UniquantProofs/Step01_*.lean` – `Step400_*.lean`: The 332 kernel-verified Lean 4 proof modules.
+* `blueprint/index.html`: Interactive visual dependency overview of the proof architecture.
+* `code/`: Differential testing, CUDA 128-bit benchmarks, and translation scripts (`differential_test.py`).
+* `.github/workflows/`: Automated Continuous Integration (CI) verifying every commit with `lake build`.
+
+
 ## What is Proven in This Repository? (332 Active Modules, Steps 01--335)
 
 ### 1. Discrete Time Quantization, Lunar Mechanics & Phase Lattices (`Steps 01–03, 10, 14, 17`)
@@ -78,55 +102,6 @@ Evaluated against a 150-digit arbitrary-precision `Decimal` ground truth ($\Delt
 ### 4. Corpus Calibration, Historical Calendars & Decipherment Theory (`Steps 20, 31, 36`)
 * **Stylometry & Ancient Calendars (`Step20`):** Proves exact cancellation of the corpus mean in Burrows' Delta z-score differences, the 820-state consonant sequence space, the ancient Egyptian 365-day calendar, and synodic beat-period identities.
 * **Minimal Hitting Sets & Shannon Unicity (`Step31, Step36`):** Proves combinatorially that exactly 6 tests suffice to falsify all 9 alternative hypotheses, and verifies the common denominator `120` for Linear A fraction signs as well as monotonicity bounds for Shannon's unicity distance.
-
-## Core Philosophy: Integer-First & Exact Scientific Computing
-
-A unifying theme across all 332 active modules in **UNIQUANT-Formal** is **exact discrete representation**: instead of approximating continuous physics, calendars, or statistical corpora with lossy floating-point numbers, the underlying algorithms operate on **exact rationals, fixed-point integers, and multi-limb bit representations**.
-
-This design yields three decisive advantages:
-* **Hardware Independence:** Integer and rational transitions produce bit-identical trajectories across Python prototypes, C++ CPUs, and CUDA GPUs.
-* **Exact Conservation by Construction:** Mass, volume, probability weights, and phase classes satisfy algebraic conservation identities rather than approximate tolerances.
-* **Machine-Checkable Contracts:** Every rounding rule, step bound, matrix dominance margin, and hitting-set certificate is verified once and for all by the Lean 4 kernel.
-
----
-
-## Source-to-Proof Traceability Matrix
-
-Every theorem in `UNIQUANT-Formal` corresponds directly to concrete equations and source files from the author's research codebase:
-
-| Proof Modules | Source Files & Papers | Verified Mathematical & Algorithmic Guarantees |
-| :--- | :--- | :--- |
-| **`Step01` – `Step03`, `Step10`, `Step14`, `Step17`** | `zyklus23.py`, *UNIQUANT Time & Lunar Papers* | Exact quantum `q = 75/1012 s`, `< 1 q` rounding bound, `529`-yr cycle, lunar parabola on `1,165,824 joe`, `299 = 13 × 23` phase lattice, Base-23 arithmetic |
-| **`Step04` – `Step09`, `Step12` – `Step13`, `Step18`** | *Observer Geometry, Reference Triads & Climate Papers* | Apparent acceleration `-2κv²/(1+κr)³`, 3D anchor triad closure, `SO(3)` invariance, Coriolis/centrifugal drift, `23^k` scale ladder, `N_eff` bias, spectral gap collapse |
-| **`Step11`, `Step15` – `Step16`** | `uniquant-cli`, `blueprint/index.html` | Standalone verified executable engine (`lake exe uniquant-cli`), trapezoidal depth inversion, interactive dependency blueprint |
-| **`Step19`, `Step21`, `Step26` – `Step28`, `Step32`, `Step37`** | `elbe_v5_core.h`, `elbe_v5_cpu.cpp`, `quant_integer_ledger.py`, `quant_integer_solver.py`, `quant_norm_v1.h` | 128/256-bit arithmetic, 16-byte GPU alignment, canonical `invert_volume` bracketing, backlog-free donor ledger, M-matrix `ℓ∞` error bounds, dyadic `K ← 2K`, `NEAREST_EVEN` & `TOWARD_ZERO` |
-| **`Step22` – `Step25`, `Step29` – `Step30`, `Step33` – `Step35`, `Step38` – `Step40`** | `quant_native_solver.cpp`, `fit_phase_targets_quant.py`, `quant_integer_training.py`, `quant_integer_diagnostics.py`, `quant_storage_grid.py` | Hydrostatic moments, CFL positivity, cut-cell integrals, Rusanov flux, two-phase sediment balance, Ridge-QP convexity, L1 polytope, squared RMS guards, CUSUM, lag-shift recovery |
-| **`Step41` -- `Step170`** | `lattice3d_1512_simulator.py`, *3D Linear Core* | Exact integer 1512 D3Q27 solver, M-matrix dominance, global 3D ledger, blow-up exclusion |
-| **`Step171` -- `Step204`** | `generate_paper_figures.py`, `verify_all.sh` | Boltzmann contraction (`6/7`), `unbounded integer arithmetic (unsigned packets for u <= 7/24)`, 37 DART buoys, 500kyr Berger pointers, Fourier heat, Maxwell, quantum walks, storm surge |
-| **`Step20`, `Step31`, `Step36`** | *Calibrate Before You Decipher*, `anker_test.py` | Burrows' Delta mean cancellation, `820`-state consonant coding, 365-day Egyptian calendar, 6-test minimal hitting sets (`10×11` matrix), Linear A denominator `120`, Shannon unicity distance |
-
-## Quick Start & Independent Verification
-
-```bash
-# 1. Clone the repository
-git clone https://github.com/joesen88/UNIQUANT-Formal.git
-cd UNIQUANT-Formal/lean4
-
-# 2. Build and verify all 332 active proof modules with the Lean 4 kernel
-lake build
-
-# 3. Run the verified executable engine
-lake exe uniquant-cli 529
-```
-
----
-
-## Repository Structure
-
-* `lean4/UniquantProofs/Step01_*.lean` – `Step204_*.lean`: The 332 kernel-verified Lean 4 proof modules.
-* `blueprint/index.html`: Interactive visual dependency overview of the proof architecture.
-* `code/`: Differential testing, CUDA 128-bit benchmarks, and translation scripts (`differential_test.py`).
-* `.github/workflows/`: Automated Continuous Integration (CI) verifying every commit with `lake build`.
 
 ## Extended Multi-Physics, Coastal Hydraulics & Celestial Mechanics (`Steps 171–204`)
 
@@ -421,3 +396,32 @@ lake exe uniquant-cli 529
 * **Steps 331–335 – Core Architecture Capstone:** Proves Nyquist-Shannon sampling margins on the $q$-lattice, discrete-to-continuum telescoping flux consistency, multi-million-step zero-drift mass conservation, and the exact $23^2 \times 1512 = 799{,}848$ space-time-cycle invariant (`Step335`, `0 sorry`).
 ### 61–72. Combinatorics, Cryptography, Signals, Condensed Matter & 400-Step Deep Proofs (`Steps 341–400`)
 * **Steps 341–400 & `code/benchmark_1512.py`:** Proves combinatorics and mathematical benchmarks (`Step400`, `0 sorry`, `397 / 397` active modules).
+
+---
+
+## Core Philosophy: Integer-First & Exact Scientific Computing
+
+A unifying theme across all 332 active modules in **UNIQUANT-Lab-Navier** is **exact discrete representation**: instead of approximating continuous physics, calendars, or statistical corpora with lossy floating-point numbers, the underlying algorithms operate on **exact rationals, fixed-point integers, and multi-limb bit representations**.
+
+This design yields three decisive advantages:
+* **Hardware Independence:** Integer and rational transitions produce bit-identical trajectories across Python prototypes, C++ CPUs, and CUDA GPUs.
+* **Exact Conservation by Construction:** Mass, volume, probability weights, and phase classes satisfy algebraic conservation identities rather than approximate tolerances.
+* **Machine-Checkable Contracts:** Every rounding rule, step bound, matrix dominance margin, and hitting-set certificate is verified once and for all by the Lean 4 kernel.
+
+---
+
+## Source-to-Proof Traceability Matrix
+
+Every theorem in `UNIQUANT-Lab-Navier` corresponds directly to concrete equations and source files from the author's research codebase:
+
+| Proof Modules | Source Files & Papers | Verified Mathematical & Algorithmic Guarantees |
+| :--- | :--- | :--- |
+| **`Step01` – `Step03`, `Step10`, `Step14`, `Step17`** | `zyklus23.py`, *UNIQUANT Time & Lunar Papers* | Exact quantum `q = 75/1012 s`, `< 1 q` rounding bound, `529`-yr cycle, lunar parabola on `1,165,824 joe`, `299 = 13 × 23` phase lattice, Base-23 arithmetic |
+| **`Step04` – `Step09`, `Step12` – `Step13`, `Step18`** | *Observer Geometry, Reference Triads & Climate Papers* | Apparent acceleration `-2κv²/(1+κr)³`, 3D anchor triad closure, `SO(3)` invariance, Coriolis/centrifugal drift, `23^k` scale ladder, `N_eff` bias, spectral gap collapse |
+| **`Step11`, `Step15` – `Step16`** | `uniquant-cli`, `blueprint/index.html` | Standalone verified executable engine (`lake exe uniquant-cli`), trapezoidal depth inversion, interactive dependency blueprint |
+| **`Step19`, `Step21`, `Step26` – `Step28`, `Step32`, `Step37`** | `elbe_v5_core.h`, `elbe_v5_cpu.cpp`, `quant_integer_ledger.py`, `quant_integer_solver.py`, `quant_norm_v1.h` | 128/256-bit arithmetic, 16-byte GPU alignment, canonical `invert_volume` bracketing, backlog-free donor ledger, M-matrix `ℓ∞` error bounds, dyadic `K ← 2K`, `NEAREST_EVEN` & `TOWARD_ZERO` |
+| **`Step22` – `Step25`, `Step29` – `Step30`, `Step33` – `Step35`, `Step38` – `Step40`** | `quant_native_solver.cpp`, `fit_phase_targets_quant.py`, `quant_integer_training.py`, `quant_integer_diagnostics.py`, `quant_storage_grid.py` | Hydrostatic moments, CFL positivity, cut-cell integrals, Rusanov flux, two-phase sediment balance, Ridge-QP convexity, L1 polytope, squared RMS guards, CUSUM, lag-shift recovery |
+| **`Step41` -- `Step170`** | `lattice3d_1512_simulator.py`, *3D Linear Core* | Exact integer 1512 D3Q27 solver, M-matrix dominance, global 3D ledger, blow-up exclusion |
+| **`Step171` -- `Step204`** | `generate_paper_figures.py`, `verify_all.sh` | Boltzmann contraction (`6/7`), `unbounded integer arithmetic (unsigned packets for u <= 7/24)`, 37 DART buoys, 500kyr Berger pointers, Fourier heat, Maxwell, quantum walks, storm surge |
+| **`Step20`, `Step31`, `Step36`** | *Calibrate Before You Decipher*, `anker_test.py` | Burrows' Delta mean cancellation, `820`-state consonant coding, 365-day Egyptian calendar, 6-test minimal hitting sets (`10×11` matrix), Linear A denominator `120`, Shannon unicity distance |
+
