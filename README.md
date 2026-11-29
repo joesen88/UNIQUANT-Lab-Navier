@@ -9,42 +9,15 @@
 
 ---
 
-## Introduction: Why Machine-Verified Mathematics?
+## Introduction: Machine-Verified 3D Fluid Dynamics & Exact Computing
 
-Scientific simulations, astronomical calendars, and quantitative historical models almost always rely on **floating-point approximations** (`float32` / `float64`) and informal empirical tests. Over long time horizons or millions of simulation steps, tiny rounding errors, catastrophic cancellations, and unverified edge cases accumulate—leading to silent numerical drift, conservation-law violations, or irreproducible results across different hardware platforms.
+Scientific simulations almost always rely on **floating-point approximations** (`float32` / `float64`) and empirical tests. Over millions of simulation steps, rounding errors and non-associative additions accumulate—causing silent numerical drift, mass-conservation violations, and irreproducible results across CPU and GPU hardware.
 
-**UNIQUANT-Formal** solves this problem at its mathematical root.
+**UNIQUANT-Lab-Navier** eliminates this problem at its mathematical root by combining **machine-verified Lean 4 proofs** (`332` active modules, `0 sorry`, `0` custom axioms) with native **C++128** and **NVIDIA CUDA** solvers:
 
-Instead of merely *testing* individual cases, this project translates the core equations, algorithms, and discrete arithmetic of the **UNIQUANT** framework into **formal mathematical proofs** checked directly by the **Lean 4** theorem prover (`0 sorry` placeholders). Every single invariant—from exact rational time quantization (`q = 75/1012 s`) and lunar cycles to bit-exact 128-bit integer fluid solvers on CPUs/GPUs and information-theoretic decipherment bounds—is guaranteed by mathematical logic to hold for **all** valid inputs without exception.
-
-### Who Is This Repository For?
-* **Scientists & Engineers** looking for provably drift-free, conservation-exact numerical solvers and bit-identical CPU/CUDA execution contracts.
-* **Mathematicians & Formal Verification Researchers** exploring large-scale, multi-domain formalization in **Lean 4** and **Mathlib** (`332` modular proof files).
-* **Reviewers & Reproducibility Auditors** who want to independently verify every mathematical claim in seconds with a single command (`lake build`).
-
----
-
-## What is UNIQUANT-Formal?
-
-**UNIQUANT-Formal** is a fully machine-checked formalization of the **UNIQUANT** mathematical and computational framework in **Lean 4** and **Mathlib**.
-
-Unlike conventional scientific codebases that rely solely on floating-point approximations and unit tests, every theorem, algebraic identity, numerical error bound, and bit-level contract in this repository has been **formally proven and verified by the Lean 4 mathematical kernel** (`0 sorry`, `0 axioms` beyond standard Lean/Mathlib foundations).
-
-### Why Does This Matter?
-
-1. **Zero Hidden Rounding or Cancellation Errors:** Complex physical simulations and chronological models often fail silently due to floating-point drift, catastrophic cancellation, or index shifts. Here, exact rational and integer arithmetic rules are proven to preserve conservation laws and eliminate numerical drift.
-2. **Bit-Exact CPU & GPU Parity:** The formal proofs establish mathematical guarantees for fixed-point solvers, canonical bracketing, and 128/256-bit multi-limb operations, ensuring deterministic, bit-identical execution across Python references, C++ CPUs, and CUDA GPUs.
-3. **Transparent, Auditable Science:** Anyone can clone this repository, run `lake build`, and have the Lean 4 compiler independently verify every claim within seconds—bridging theoretical physics, computational hydrodynamics, and mathematical decipherment.
-
----
-
-## Core Physical Paradigm: Purely Linear, Laminar & Probabilistic Location Dynamics
-
-Across the Lean 4 formalization (`Steps 141–171`, `Step 181`) and the CUDA 128-bit implementation, fluid dynamics is formulated without nonlinear convective blow-up terms:
-
-1. **Purely Linear & Globally Laminar Core (`Steps 129, 135, 143, 158, 171`):** Legacy nonlinear vorticity formulations are replaced by a strictly diagonally dominant **M-matrix** linear operator (`denominator = 1512`, $\nu = 1/6$). Exact algebraic shear contraction (`1296/1512 = 6/7`) guarantees unconditional laminar stability and excludes finite-time blow-up (`Step 165`).
-2. **Probability of Location Change (`Steps 141–155`):** Particle transport is governed by a timeless, stateless **Markov transition simplex** ($W_i \ge 0, \sum W_i = 216$), coupling exact 3D momentum $(m_x, m_y, m_z)$ directly to the discrete probability of changing lattice location without time-dependent drift parameters.
-3. **Exact Cell Density & Mass Conservation (`Steps 156, 161–164, 181`):** Macroscopic cell density $N$ (and mass $\rho$) is represented by exact integer sums over the 27 lattice directions ($z_+ + z_- = 1512 \cdot N$), preserving global density and volume with **0 LSB** drift across arbitrary time horizons.
+* **Purely Linear, Laminar & Probabilistic Core (`Steps 141–171`, `Step 181`):** Replaces nonlinear convective blow-up terms with a strictly diagonally dominant **M-matrix** linear operator (`denominator = 1512`, $\nu = 1/6$, shear contraction `1296/1512 = 6/7`). Particle transport is governed by a timeless **Markov transition simplex** ($W_i \ge 0, \sum W_i = 216$) coupling 3D momentum $(m_x, m_y, m_z)$ to the exact probability of location change, while macroscopic cell density $N$ satisfies exact integer conservation ($z_+ + z_- = 1512 \cdot N$, **0 LSB** drift).
+* **Bit-Exact CPU & GPU Parity (`0 LSB`):** Exact rational time quantization (`q = 75/1012 s`) and 128-bit integer arithmetic guarantee bit-identical trajectories across Python references, multi-core CPUs, and CUDA GPUs.
+* **Who Is This For?** Physicists and CFD engineers seeking provably drift-free solvers, formal verification researchers exploring large-scale **Lean 4 / Mathlib** proofs, and reviewers who can audit every theorem in seconds via `lake build`.
 
 ## 1. 3D Navier-Stokes / D3Q27 Lattice Benchmarks (NVIDIA RTX 5070)
 
