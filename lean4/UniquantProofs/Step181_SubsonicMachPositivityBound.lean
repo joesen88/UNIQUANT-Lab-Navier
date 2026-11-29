@@ -25,4 +25,9 @@ public theorem supersonic_mach_breakdown {W N cm : Int}
   unfold aeroOpposite1512
   nlinarith
 
+public theorem unbounded_integer_conservation_all_magnitudes (W c N m : Int) :
+    W * (7 * N + 24 * (c * m)) + W * (7 * N - 24 * (c * m)) = 14 * (W * N) /\
+    W * (7 * N + 24 * (c * m)) - W * (7 * N - 24 * (c * m)) = 48 * W * (c * m) := by
+  constructor <;> ring
+
 end UniquantProofs.Step181

@@ -325,7 +325,7 @@ lake exe uniquant-cli 529
 * **Step 180 – Complete UNIQUANT Capstone (`Step180`):** Unifies the fluid contraction, tsunami reciprocity, Berger pointers, and historical calendar theorems (`Steps 171–179`, `0 sorry`) into one kernel-verified capstone.
 
 ### 33. Subsonic Mach Bound, Heat Conduction, Acoustics & Maxwell Scattering (`Steps 181–185`)
-* **Step 181 – Unbounded Integer Conservation & Signed/Unsigned Packet Regime (`unbounded integer arithmetic (unsigned packets for u <= 7/24)`):** Proves the exact positivity inequality $24\,|c \cdot m| \le 7\,N$ (`0 <= aeroOpposite1512`), sharply delimiting the subsonic laminar domain from compressible shock regimes.
+* **Step 181 – Unbounded Integer Conservation & Signed/Unsigned Packet Regime (`unbounded integer arithmetic (unsigned packets for u <= 7/24)`):** Proves the exact positivity inequality $24\,|c \cdot m| \le 7\,N$ (`0 <= aeroOpposite1512`), marking the sign transition between unsigned ($z_- \ge 0$) and signed ($z_- \in \mathbb{Z}$) packets while exact conservation holds for all integers.
 * **Step 182 – Discrete Fourier Heat Conduction Law (`-504 dT`):** Proves exact integer thermal energy conservation and the discrete Fourier conduction flux $\Delta q = -504\,(T_+ - T_-)$ on the `1512` grid.
 * **Step 183 – Convective Heat Exchanger & Péclet Maximum Principle (`Pe <= 2`):** Proves strict discrete temperature bounds ($1512\,T_{\min} \le z \le 1512\,T_{\max}$) for advective–diffusive heat exchangers up to $|u| \le 2$.
 * **Step 184 – Exact D3Q27 Lattice Speed of Sound (`c_s^2 = 1/3`):** Derives the exact integer velocity-moment ratio $c_s^2 = 72/216 = 1/3$ and lossless acoustic wave energy conservation ($p_+^2 + p_-^2 = \mathrm{const}$).
