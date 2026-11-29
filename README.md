@@ -412,24 +412,9 @@ lake exe uniquant-cli 529
 * **Steps 251–255 – Einstein 1905 Annus Mirabilis:** Proves Lorentz invariance of $E^2 - (pc)^2$, subluminal relativistic velocity addition ($v_{\mathrm{total}} < c$), photoelectric quantum kinetic threshold ($h\nu - W > 0$), and linear Brownian mean-square displacement ($\langle x^2 \rangle = 2Dt$) (`Step255`, `0 sorry`).
 * **Steps 256–260 – Einstein 1915 General Relativity:** Proves the equivalence principle ($m_i = m_g \implies a = g$), gravitational redshift clock slowing, Schwarzschild horizon scaling ($r_s c^2 = 2GM$), and positive anomalous perihelion precession (`Step260`, `0 sorry`).
 
-### 45. Gravitational Waves, Bose–Einstein Condensates, Lasers & Friedmann Cosmology (`Steps 261–265`)
-* **Steps 261–265 – Einstein Quantum & Cosmological Extensions:** Proves quadrupole gravitational-wave luminosity scaling ($P \propto \dddot{Q}^2$), macroscopic Bose–Einstein condensation below $T_c$, Einstein A/B stimulated-emission population inversion, and positive flat Friedmann cosmic expansion (`Step265`, `0 sorry`).
-
-### 45–46. Gravitational Waves, BEC, Lasers, Wormholes, EPR & Quantum Duality (`Steps 261–270`)
-* **Steps 261–265 – Gravitational Waves, BEC, Einstein Lasers & Friedmann Expansion:** Proves quadrupole luminosity scaling, macroscopic Bose–Einstein condensation, stimulated-emission population inversion, and flat Friedmann expansion (`Step265`, `0 sorry`).
-* **Steps 266–270 – Einstein–Rosen Bridge, EPR Entanglement, Planck Quanta & de Broglie Duality:** Proves Einstein–Rosen throat regularity ($r \ge r_s$), EPR singlet anti-correlation ($s_A + s_B = 0$), discrete Planck oscillator energy steps, and de Broglie momentum–wavelength duality (`Step270`, `0 sorry`).
-
 ### 45–47. Gravitational Waves, BEC, Wormholes, EPR & Quantum Information (`Steps 261–275`)
 * **Steps 261–270 – Gravitational Waves, BEC, Lasers, Wormholes, EPR & Planck Quanta:** Proves quadrupole luminosity scaling, Bose–Einstein condensation, laser population inversion, Friedmann expansion, Einstein–Rosen throat bounds, EPR singlet anti-correlation, and Planck energy steps (`Step270`, `0 sorry`).
 * **Steps 271–275 – No-Cloning, Heisenberg Uncertainty, Teleportation & 3-Qubit Error Correction:** Proves the bilinear no-cloning obstruction, Heisenberg uncertainty product positivity, Pauli-XZ teleportation involution, and 3-qubit majority-vote fault tolerance (`Step275`, `0 sorry`).
-
-### 46–48. Wormholes, Quantum Information & UNIQUANT Singularity Resolutions (`Steps 266–280`)
-* **Steps 266–275 – Einstein–Rosen Bridge, EPR, Planck, No-Cloning, Heisenberg & Teleportation:** Proves wormhole throat bounds, EPR singlet anti-correlation, Planck quantum energy steps, de Broglie duality, no-cloning cross-term obstruction, Heisenberg uncertainty positivity, and 3-qubit majority error correction (`Step275`, `0 sorry`).
-* **Steps 276–280 – UNIQUANT Discrete Resolutions of Hard Singularities:** Proves bounded 3D vortex enstrophy contraction ($6/7$), Wilson area-law string tension ($(\beta/D)^{RT}$), discrete Regge simplicial Bianchi conservation, and finite-state quantum Poincaré recurrence (`Step280`, `0 sorry`).
-
-### 46–48. Wormholes, Quantum Information & UNIQUANT Singularity Resolutions (`Steps 266–280`)
-* **Steps 266–275 – Einstein–Rosen Bridge, EPR, Planck, No-Cloning, Heisenberg & Teleportation:** Proves wormhole throat bounds, EPR singlet anti-correlation, Planck quantum energy steps, de Broglie duality, no-cloning cross-term obstruction, Heisenberg uncertainty positivity, and 3-qubit majority error correction (`Step275`, `0 sorry`).
-* **Steps 276–280 – UNIQUANT Discrete Resolutions of Hard Singularities:** Proves bounded 3D vortex enstrophy contraction ($6/7$), Wilson area-law string tension ($(\beta/D)^{RT}$), discrete Regge simplicial Bianchi conservation, and finite-state quantum Poincaré recurrence (`Step280`, `0 sorry`).
 
 ### 49–50. Superconductivity, Game Theory, Shannon Capacity & Feynman Paths (`Steps 281–290`)
 * **Steps 281–285 – Superconducting Flux Quantization, Josephson Effect & Game Theory:** Proves fluxoid quantization steps, AC Josephson voltage–frequency scaling ($hf = 2eV$), zero-sum minimax duality, and Nash equilibrium deviation stability (`Step285`, `0 sorry`).
@@ -440,22 +425,6 @@ lake exe uniquant-cli 529
 
 ### 53. Ultra-Deep Masterworks: 3D Poincaré Vortex Decay, SU(3) Color, 4D Regge Gravity & Gödel Diagonalization (`Steps 301–305`)
 * **Steps 301–305 – Ultra-Deep Foundations:** Proves critical Poincaré enstrophy dissipation in 3D flows, SU(3) baryon and meson color-singlet neutrality, 4D simplicial Regge–Einstein–Hilbert hinge action additivity, and Gödel–Cantor self-reference diagonal separation (`Step305`, `0 sorry`).
-
-### 54. Pure Number Theory & Algebraic Gems: Brahmagupta–Fibonacci, Euler Four-Square, Sophie Germain & Nicomachus (`Steps 306–310`)
-* **Steps 306–310 – Classical Number Theory Identities:** Proves the Brahmagupta–Fibonacci two-square identity, Euler quaternion four-square norm multiplicativity, Sophie Germain quartic factorization ($a^4+4b^4$), and Nicomachus cubic–triangular induction step (`Step310`, `0 sorry`).
-
-### 54–55. Number Theory Gems, Pell D=61, Fibonacci–Cassini & 3D Lagrange (`Steps 306–315`)
-* **Steps 306–315 – Diophantine & Determinant Mastery:** Proves Brahmagupta–Fibonacci two-square multiplication, Euler quaternion four-square norm, Sophie Germain quartic factorization, Nicomachus cubic–triangular step, Pell composition, the $D=61$ giant fundamental certificate ($1766319049^2 - 61\cdot 226153980^2 = 1$), Fibonacci–Cassini determinant alternation, and the 3D Lagrange cross-product norm identity (`Step315`, `0 sorry`).
-
-### 55. Pell D=61 Giant Certificate, Fibonacci–Cassini & 3D Lagrange (`Steps 311–315`)
-* **Steps 311–315 – Diophantine & Determinant Mastery:** Proves Brahmagupta–Pell composition, the $D=61$ minimal giant fundamental certificate ($1766319049^2 - 61\cdot 226153980^2 = 1$), Fibonacci–Cassini determinant alternation, and the 3D Lagrange cross-product norm identity (`Step315`, `0 sorry`).
-
-### 56. Einstein Gravitational Lensing, Smoluchowski Diffusion, Einstein–de Haas & 4D Trace (`Steps 316–320`)
-* **Steps 316–320 – Einstein Complete Legacy:** Proves the $2\times$ General Relativistic gravitational-lensing light deflection ($\alpha_{\mathrm{GR}} = 2\alpha_{\mathrm{Newton}}$), positive Einstein–Smoluchowski diffusion, Einstein–de Haas spin-rotation conservation, and the 4D Einstein field-equation trace identity (`Step320`, `0 sorry`).
-
-### 55–56. Pell D=61, Fibonacci–Cassini & Einstein Complete Legacy (`Steps 311–320`)
-* **Steps 311–315 – Diophantine & Determinant Mastery:** Proves Brahmagupta–Pell composition, the $D=61$ giant fundamental certificate ($1766319049^2 - 61\cdot 226153980^2 = 1$), Fibonacci–Cassini determinant alternation, and 3D Lagrange cross-product norm identity (`Step315`, `0 sorry`).
-* **Steps 316–320 – Einstein Complete Legacy:** Proves the $2\times$ General Relativistic gravitational-lensing light deflection ($\alpha_{\mathrm{GR}} = 2\alpha_{\mathrm{Newton}}$), positive Einstein–Smoluchowski diffusion, Einstein–de Haas spin-rotation conservation, and the 4D Einstein field-equation trace identity (`Step320`, `0 sorry`).
 
 ### 55–56. Pell D=61, Fibonacci–Cassini & Einstein Complete Legacy (`Steps 311–320`)
 * **Steps 311–315 – Diophantine & Determinant Mastery:** Proves Brahmagupta–Pell composition, the $D=61$ giant fundamental certificate ($1766319049^2 - 61\cdot 226153980^2 = 1$), Fibonacci–Cassini determinant alternation, and 3D Lagrange cross-product norm identity (`Step315`, `0 sorry`).
