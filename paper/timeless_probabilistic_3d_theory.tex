@@ -34,6 +34,9 @@ Case & Role & RMSE [$\mathrm{Lq}$] & RMSE [mm] & Case & Role & RMSE [$\mathrm{Lq
 \bottomrule
 \end{tabular}
 \end{center}
+\subsection{Geometry-Independent Invariance Across Pre- and Post-Dredging Epochs}
+A decisive test against empirical curve-fitting is geometric modification at a fixed geographic location. Fairway deepening (dredging) of the Elbe estuary altered the tidal storage volume $V(h)$ and wetted cross-sectional area $A(h)$ between the pre-dredging (\texttt{pre}) and post-dredging (\texttt{post}) bathymetric epochs while leaving the geographic orientation, astronomical forcing, and physical laws unchanged. Evaluating both bathymetric epochs (\texttt{storage\_um\_pre} and \texttt{storage\_um\_post}) under a single invariant set of physical parameters and strict per-epoch acceptance guards (\texttt{JointScore}) verifies that the linear Newtonian force and probabilistic transport laws hold independently of channel geometry.
+
 \section{Goldstein--Kac Wave-Packet Kernel}
 In channels and oceans, the bidirectional packet walk $(a^+,a^-)$ with reversal probability $p=\frac{1}{2}(1-e^{-r\Delta t})$ realizes the exact Kolmogorov transition law (\texttt{Step149}, \texttt{Step158}) and laminar impedance scattering (\texttt{Step147}, \texttt{Step154}).
 \section{Exact Integer 3D Lattice Core (Denominator 1512) and Multi-Species Transport}
