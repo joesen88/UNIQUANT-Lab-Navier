@@ -5,7 +5,7 @@
 * **3D Navier-Stokes & CUDA Software DOI:** `10.5281/zenodo.24663087`
 * **Formalization Software DOI:** `10.5281/zenodo.24629562`
 * **Based on Research DOI (Uniquant23):** `10.5281/zenodo.24570873`
-* **Status:** `332 / 332 Active Modules Kernel-Verified (Steps 01--335) (Build completed successfully, 0 sorry)`
+* **Status:** `397 / 397 Active Modules Kernel-Verified (Steps 01--400) (Build completed successfully, 0 sorry)`
 * **Author:** J. C. Anders (2026)
 * **Formal Verification Repository:** [`https://github.com/joesen88/UNIQUANT-Formal`](https://github.com/joesen88/UNIQUANT-Formal)
 * **Primary Research & Papers Repository:** [`https://github.com/joesen88/Uniquant23`](https://github.com/joesen88/Uniquant23) (*"How to answer Plato's question: what uniform and orderly motions must be assumed in order to account for the apparent motions of the planets"*)
@@ -16,7 +16,7 @@
 
 Scientific simulations almost always rely on **floating-point approximations** (`float32` / `float64`) and empirical tests. Over millions of simulation steps, rounding errors and non-associative additions accumulate—causing silent numerical drift, mass-conservation violations, and irreproducible results across CPU and GPU hardware.
 
-**UNIQUANT-Lab-Navier** eliminates this problem at its mathematical root by combining **machine-verified Lean 4 proofs** (`332` active modules, `0 sorry`, `0` custom axioms) with native **C++128** and **NVIDIA CUDA** solvers:
+**UNIQUANT-Lab-Navier** eliminates this problem at its mathematical root by combining **machine-verified Lean 4 proofs** (`397` active modules, `0 sorry`, `0` custom axioms) with native **C++128** and **NVIDIA CUDA** solvers:
 
 * **Purely Linear, Laminar & Probabilistic Core (`Steps 141–171`, `Step 181`):** Replaces nonlinear convective blow-up terms with a strictly diagonally dominant **M-matrix** linear operator (`denominator = 1512`, $\nu = 1/6$, shear contraction `1296/1512 = 6/7`). Particle transport is governed by a timeless **Markov transition simplex** ($W_i \ge 0, \sum W_i = 216$) coupling 3D momentum $(m_x, m_y, m_z)$ to the exact probability of location change, while macroscopic cell density $N$ satisfies exact integer conservation ($z_+ + z_- = 1512 \cdot N$, **0 LSB** drift).
 * **Bit-Exact CPU & GPU Parity (`0 LSB`):** Exact rational time quantization (`q = 75/1012 s`) and 128-bit integer arithmetic guarantee bit-identical trajectories across Python references, multi-core CPUs, and CUDA GPUs.
@@ -46,7 +46,6 @@ Evaluated against standard IEEE-754 solvers (`SciPy RK45`, `LSODA`, `DOP853`, an
 | **UNIQUANT C++128 (16-Core OMP)** | $10^4$ trajs $\times 10^4$ steps | **0.70 s** | **142.1 MSteps/s** | Synchronous rational lockstep |
 | **Native CUDA `float64` (RTX 5070)** | $10^5$ trajs $\times 10^4$ steps ($10^9$) | 200.62 ms | 4.98 GSteps/s | **35.29** CPU–GPU self-divergence |
 | **UNIQUANT CUDA128 (RTX 5070)** | $10^5$ trajs $\times 10^4$ steps ($10^9$) | **521.32 ms** | **1.92 GSteps/s** | **0 LSB** CPU–GPU parity ($\langle z \rangle = 23.5569$) |
-
 | **UNIQUANT CUDA128 (8 GB VRAM)** | $1.65 \times 10^8$ trajs $\times 600$ steps ($9.9 \times 10^{10}$) | **46.83 s** | **2.12 GSteps/s** | **0 LSB** sustained peak throughput |
 
 ### Deterministic Chaos Prediction Horizon (Lyapunov Time)
@@ -64,7 +63,7 @@ Evaluated against a 150-digit arbitrary-precision `Decimal` ground truth ($\Delt
 git clone https://github.com/joesen88/UNIQUANT-Lab-Navier.git
 cd UNIQUANT-Lab-Navier/lean4
 
-# 2. Build and verify all 332 active proof modules with the Lean 4 kernel
+# 2. Build and verify all 397 active proof modules with the Lean 4 kernel
 lake build
 
 # 3. Run the verified executable engine
@@ -75,13 +74,13 @@ lake exe uniquant-cli 529
 
 ## Repository Structure
 
-* `lean4/UniquantProofs/Step01_*.lean` – `Step400_*.lean`: The 332 kernel-verified Lean 4 proof modules.
+* `lean4/UniquantProofs/Step01_*.lean` – `Step400_*.lean`: The 397 kernel-verified Lean 4 proof modules.
 * `blueprint/index.html`: Interactive visual dependency overview of the proof architecture.
 * `code/`: Differential testing, CUDA 128-bit benchmarks, and translation scripts (`differential_test.py`).
 * `.github/workflows/`: Automated Continuous Integration (CI) verifying every commit with `lake build`.
 
 
-## What is Proven in This Repository? (332 Active Modules, Steps 01--335)
+## What is Proven in This Repository? (397 Active Modules, Steps 01--400)
 
 ### 1. Discrete Time Quantization, Lunar Mechanics & Phase Lattices (`Steps 01–03, 10, 14, 17`)
 * **Fundamental Time Quantum (`Step01`):** Defines the exact rational quantum `q = 75/1012 s`, proves that interval rounding errors never exceed `1 q`, and establishes the `529`-year anchor period (`23^2`) with step size `9/23`.
