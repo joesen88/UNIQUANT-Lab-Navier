@@ -428,3 +428,7 @@ lake exe uniquant-cli 529
 ### 55–56. Pell D=61, Fibonacci–Cassini & Einstein Complete Legacy (`Steps 311–320`)
 * **Steps 311–315 – Diophantine & Determinant Mastery:** Proves Brahmagupta–Pell composition, the $D=61$ giant fundamental certificate ($1766319049^2 - 61\cdot 226153980^2 = 1$), Fibonacci–Cassini determinant alternation, and 3D Lagrange cross-product norm identity (`Step315`, `0 sorry`).
 * **Steps 316–320 – Einstein Complete Legacy:** Proves the $2\times$ General Relativistic gravitational-lensing light deflection ($\alpha_{\mathrm{GR}} = 2\alpha_{\mathrm{Newton}}$), positive Einstein–Smoluchowski diffusion, Einstein–de Haas spin-rotation conservation, and the 4D Einstein field-equation trace identity (`Step320`, `0 sorry`).
+
+### 55–56. Pell D=61, Fibonacci–Cassini & Einstein Complete Legacy (`Steps 311–320`)
+* **Steps 311–315 – Diophantine & Determinant Mastery:** Proves Brahmagupta–Pell composition, the $D=61$ giant fundamental certificate ($1766319049^2 - 61\cdot 226153980^2 = 1$), Fibonacci–Cassini determinant alternation, and 3D Lagrange cross-product norm identity (`Step315`, `0 sorry`).
+* **Steps 316–320 – Einstein Complete Legacy:** Proves the $2\times$ General Relativistic gravitational-lensing light deflection ($\alpha_{\mathrm{GR}} = 2\alpha_{\mathrm{Newton}}$), positive Einstein–Smoluchowski diffusion, Einstein–de Haas spin-rotation conservation, and the 4D Einstein field-equation trace identity (`Step320`, `0 sorry`).
