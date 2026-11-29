@@ -98,6 +98,15 @@ Additional GPU and CPU experiments quantify exact conservation against standard 
     \item \textbf{Complete 397-Module Suite (\texttt{Step341}--\texttt{Step400}):} Extends Lean~4 kernel verification to combinatorics, lattice cryptography, signal processing, and condensed matter (\texttt{code/benchmark\_1512.py}, $0$ \texttt{sorry}).
 \end{itemize}
 
+\subsection{Theoretical Rationale: Why Integer Lattices Outperform Floating-Point Solvers}
+The empirical gains observed across fluid and chaotic ODE benchmarks follow directly from four algebraic and architectural properties:
+\begin{enumerate}
+    \item \textbf{Exact Divisibility of $1512 = 7 \times 216$:} Because D3Q27 weights sum to $216 = 6^3$, pairing them with relaxation factor $7$ ($\nu = 1/6$) yields the exact integer denominator $1512$. Routing truncation remainders of all $26$ moving directions into the rest population ($q=0$) enforces telescopic mass conservation ($0\,\mathrm{LSB}$ vs.\ $-0.000084\%$ leakage in \texttt{float32}).
+    \item \textbf{Ring Associativity vs.\ IEEE-754 FMA Drift:} Floating-point addition is non-associative and GPUs apply Fused Multiply-Add (FMA) contractions that differ from CPU rounding, triggering chaotic amplification ($35.29$ divergence in \texttt{float64}). Integer arithmetic in $\mathbb{Z}/2^{128}\mathbb{Z}$ is strictly associative across x86-64 and CUDA, guaranteeing $0\,\mathrm{LSB}$ parity.
+    \item \textbf{Elimination of Adaptive Step-Size Overhead and Mantissa Expansion:} Fixed rational stepping ($\Delta t = q/8$) avoids step-rejection branching ($145\times$ speedup over \texttt{RK45}, $87\times$ over \texttt{LSODA}), while $\mathrm{SCALE}=10^{30}$ ($\approx 100$ significand bits vs.\ $53$ bits in \texttt{float64}) suppresses initial quantization noise by $14$ orders of magnitude, extending the Lyapunov horizon by $+88.3\%$ ($77.93\,\mathrm{s}$).
+    \item \textbf{Bypassing Consumer GPU \texttt{FP64} Throttling:} Consumer GPUs throttle IEEE-754 \texttt{float64} throughput to $1/64$ of peak rate, whereas integer ALUs execute at full throughput, sustaining $936.7\,\mathrm{MLUPS}$ at $9.48\,\mathrm{GB}$ VRAM via coalesced Structure-of-Arrays (SoA) memory access.
+\end{enumerate}
+
 \begin{table}[h]
 \centering
 \caption{3D D3Q27 lattice hydrodynamics on NVIDIA RTX~5070 ($1512$ denominator).}
