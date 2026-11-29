@@ -39,7 +39,7 @@ open Finset
 
 /-- Probabilistically weighted 3D linear momentum redirection operator
     combining transition probabilities `P i j` with 3D directional redirection `R i j`. -/
-public def probRedirect {ι : Type*} [Fintype ι]
+@[expose] public def probRedirect {ι : Type*} [Fintype ι]
     (P : ι → ι → ℝ) (R : ι → ι → Fin 3 → Fin 3 → ℝ)
     (M : ι → Fin 3 → ℝ) (i : ι) (d : Fin 3) : ℝ :=
   ∑ j : ι, P i j * (∑ c : Fin 3, R i j d c * M j c)
