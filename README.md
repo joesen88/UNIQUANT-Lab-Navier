@@ -38,6 +38,14 @@ Unlike conventional scientific codebases that rely solely on floating-point appr
 
 ---
 
+## Core Physical Paradigm: Purely Linear, Laminar & Probabilistic Location Dynamics
+
+Across the Lean 4 formalization (`Steps 141–171`, `Step 181`) and the CUDA 128-bit implementation, fluid dynamics is formulated without nonlinear convective blow-up terms:
+
+1. **Purely Linear & Globally Laminar Core (`Steps 129, 135, 143, 158, 171`):** Legacy nonlinear vorticity formulations are replaced by a strictly diagonally dominant **M-matrix** linear operator (`denominator = 1512`, $\nu = 1/6$). Exact algebraic shear contraction (`1296/1512 = 6/7`) guarantees unconditional laminar stability and excludes finite-time blow-up (`Step 165`).
+2. **Probability of Location Change (`Steps 141–155`):** Particle transport is governed by a timeless, stateless **Markov transition simplex** ($W_i \ge 0, \sum W_i = 216$), coupling exact 3D momentum $(m_x, m_y, m_z)$ directly to the discrete probability of changing lattice location without time-dependent drift parameters.
+3. **Exact Cell Density & Mass Conservation (`Steps 156, 161–164, 181`):** Macroscopic cell density $N$ (and mass $\rho$) is represented by exact integer sums over the 27 lattice directions ($z_+ + z_- = 1512 \cdot N$), preserving global density and volume with **0 LSB** drift across arbitrary time horizons.
+
 ## 1. 3D Navier-Stokes / D3Q27 Lattice Benchmarks (NVIDIA RTX 5070)
 
 Benchmarked on an **NVIDIA GeForce RTX 5070 (12 GB GDDR7)** using exact integer collision-and-streaming kernels (`denominator = 1512`, $\nu = 1/6$, `Steps 156–164` & `Step 171`) with exact telescopic remainder conservation:
