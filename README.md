@@ -2,7 +2,7 @@
 
 * **Formalization Software DOI:** `10.5281/zenodo.24629562`
 * **Based on Research DOI (Uniquant23):** `10.5281/zenodo.24570873`
-* **Status:** `312 / 312 Active Modules Kernel-Verified (Steps 01--315) (Build completed successfully, 0 sorry)`
+* **Status:** `317 / 317 Active Modules Kernel-Verified (Steps 01--320) (Build completed successfully, 0 sorry)`
 * **Author:** J. C. Anders (2026)
 * **Formal Verification Repository:** [`https://github.com/joesen88/UNIQUANT-Formal`](https://github.com/joesen88/UNIQUANT-Formal)
 * **Primary Research & Papers Repository:** [`https://github.com/joesen88/Uniquant23`](https://github.com/joesen88/Uniquant23) (*"How to answer Plato's question: what uniform and orderly motions must be assumed in order to account for the apparent motions of the planets"*)
@@ -72,7 +72,7 @@ Unlike conventional scientific codebases that rely solely on floating-point appr
 
 ## Core Philosophy: Integer-First & Exact Scientific Computing
 
-A unifying theme across all 312 active modules in **UNIQUANT-Formal** is **exact discrete representation**: instead of approximating continuous physics, calendars, or statistical corpora with lossy floating-point numbers, the underlying algorithms operate on **exact rationals, fixed-point integers, and multi-limb bit representations**.
+A unifying theme across all 317 active modules in **UNIQUANT-Formal** is **exact discrete representation**: instead of approximating continuous physics, calendars, or statistical corpora with lossy floating-point numbers, the underlying algorithms operate on **exact rationals, fixed-point integers, and multi-limb bit representations**.
 
 This design yields three decisive advantages:
 * **Hardware Independence:** Integer and rational transitions produce bit-identical trajectories across Python prototypes, C++ CPUs, and CUDA GPUs.
@@ -103,7 +103,7 @@ Every theorem in `UNIQUANT-Formal` corresponds directly to concrete equations an
 git clone https://github.com/joesen88/UNIQUANT-Formal.git
 cd UNIQUANT-Formal/lean4
 
-# 2. Build and verify all 312 active proof modules with the Lean 4 kernel
+# 2. Build and verify all 317 active proof modules with the Lean 4 kernel
 lake build
 
 # 3. Run the verified executable engine
@@ -421,3 +421,6 @@ lake exe uniquant-cli 529
 
 ### 55. Pell D=61 Giant Certificate, Fibonacci–Cassini & 3D Lagrange (`Steps 311–315`)
 * **Steps 311–315 – Diophantine & Determinant Mastery:** Proves Brahmagupta–Pell composition, the $D=61$ minimal giant fundamental certificate ($1766319049^2 - 61\cdot 226153980^2 = 1$), Fibonacci–Cassini determinant alternation, and the 3D Lagrange cross-product norm identity (`Step315`, `0 sorry`).
+
+### 56. Einstein Gravitational Lensing, Smoluchowski Diffusion, Einstein–de Haas & 4D Trace (`Steps 316–320`)
+* **Steps 316–320 – Einstein Complete Legacy:** Proves the $2\times$ General Relativistic gravitational-lensing light deflection ($\alpha_{\mathrm{GR}} = 2\alpha_{\mathrm{Newton}}$), positive Einstein–Smoluchowski diffusion, Einstein–de Haas spin-rotation conservation, and the 4D Einstein field-equation trace identity (`Step320`, `0 sorry`).
