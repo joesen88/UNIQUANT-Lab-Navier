@@ -121,7 +121,7 @@ lake exe uniquant-cli 529
 
 ## Extended Multi-Physics, Coastal Hydraulics & Celestial Mechanics (`Steps 171–204`)
 
-* **Discrete Boltzmann Contraction & Laminar Stability (`Steps 171, 181`):** Exact shear contraction (`1296/1512 = 6/7`) and aerodynamic subsonic Mach bound (`unbounded integer arithmetic (unsigned packets for u <= 7/24)`, `24 * |c * m| <= 7 * N`).
+* **Discrete Boltzmann Contraction & Laminar Stability (`Steps 171, 181`):** Exact shear contraction (`1296/1512 = 6/7`) and exact conservation for all integers (`unbounded integer arithmetic (unsigned packets for u <= 7/24)`, `24 * |c * m| <= 7 * N`).
 * **Global Tsunami Reciprocity, Power Law & Ocean Virial Equipartition (`Steps 172, 174–175, 194`):** Exact path reciprocity, `r^(-3/4)` transverse decay, Green's shoaling law (`A^4 * h = const`), `50/50` potential–kinetic virial equipartition, and `0` volume drift across `37` NOAA DART buoys (`7.6 min` RMS).
 * **500,000-Year Rational Celestial Mechanics & Calendars (`Steps 173, 178–180, 196`):** Drift-free 19-pointer Berger planetary engine (`±1/2 q` zero crossings), Maya Calendar Round (`22,127,339,520 q`), Hebrew Molad (`1,549,236,392 / 45 q`), and Kepler's 3rd Law.
 * **Thermodynamics, Acoustics, Maxwell Scattering & Quantum Walks (`Steps 182–190, 195`):** Discrete Fourier conduction (`-504 dT`), convective heat-exchanger maximum principle (`Pe <= 2`), Carnot work bound, D3Q27 speed of sound (`c_s^2 = 1/3`), impedance scattering energy conservation, Moens–Korteweg pulse waves, Hadamard quantum-walk unitarity, Tellegen network power conservation, and MHD Alfvén waves.
@@ -265,7 +265,7 @@ lake exe uniquant-cli 529
 * **Step 136 – Nonlocal 3D Pressure–Velocity Coupling Estimate:** Proves exact algebraic bounds controlling nonlocal pressure gradients via discrete velocity differences across 3D domains.
 * **Step 137 – Critical Scaling Invariance of Nonlocal Pressure Integrals:** Establishes exact integer scaling invariance of pressure-gradient energy bounds under simultaneous grid-step rescaling.
 * **Step 138 – Combined Lamb-Vector & Bernoulli Head Bounds:** Proves uniform upper bounds on Bernoulli hydraulic head along 3D streamlines using Lamb-vector orthogonality.
-* **Step 139 – Bounded-Energy Global Laminar Continuation:** Proves that finite initial kinetic energy combined with sub-critical viscous damping guarantees global-in-time laminar regularity.
+* **Step 139 – Bounded-Energy Global Laminar Continuation:** Proves that finite initial kinetic energy combined with unconditional linear viscous damping guarantees global-in-time laminar regularity.
 * **Step 140 – Complete Analytic Synthesis (`Step140`):** Unifies the nonlocal 3D pressure, scaling, and Lamb-vector / Bernoulli head theorems (`Steps 136–139`, `0 sorry`) into one kernel-verified statement.
 
 ### 25. Probability Simplex, Markov Transitions & Refactoring (`Steps 141–145`)
@@ -327,7 +327,7 @@ lake exe uniquant-cli 529
 ### 33. Subsonic Mach Bound, Heat Conduction, Acoustics & Maxwell Scattering (`Steps 181–185`)
 * **Step 181 – Unbounded Integer Conservation & Signed/Unsigned Packet Regime (`unbounded integer arithmetic (unsigned packets for u <= 7/24)`):** Proves the exact positivity inequality $24\,|c \cdot m| \le 7\,N$ (`0 <= aeroOpposite1512`), marking the sign transition between unsigned ($z_- \ge 0$) and signed ($z_- \in \mathbb{Z}$) packets while exact conservation holds for all integers.
 * **Step 182 – Discrete Fourier Heat Conduction Law (`-504 dT`):** Proves exact integer thermal energy conservation and the discrete Fourier conduction flux $\Delta q = -504\,(T_+ - T_-)$ on the `1512` grid.
-* **Step 183 – Convective Heat Exchanger & Péclet Maximum Principle (`Pe <= 2`):** Proves strict discrete temperature bounds ($1512\,T_{\min} \le z \le 1512\,T_{\max}$) for advective–diffusive heat exchangers up to $|u| \le 2$.
+* **Step 183 – Convective Heat Exchanger & Péclet Maximum Principle (`Pe <= 2`):** Proves strict discrete temperature bounds ($1512\,T_{\min} \le z \le 1512\,T_{\max}$) for advective–diffusive heat exchangers up to $|u| \le 2$ (in grid units $\Delta x / q$) while exact thermal energy conservation holds for all integers $u \in \mathbb{Z}$.
 * **Step 184 – Exact D3Q27 Lattice Speed of Sound (`c_s^2 = 1/3`):** Derives the exact integer velocity-moment ratio $c_s^2 = 72/216 = 1/3$ and lossless acoustic wave energy conservation ($p_+^2 + p_-^2 = \mathrm{const}$).
 * **Step 185 – Impedance Scattering & Maxwell–Poynting Energy Conservation:** Proves exact energy conservation across arbitrary impedance jumps $Z_1 \to Z_2$ ($Z_2(Z_2-Z_1)^2 + Z_1(2Z_2)^2 = Z_2(Z_1+Z_2)^2$) and the Riemann decomposition $(E+H)^2+(E-H)^2=2(E^2+H^2)$.
 
@@ -336,7 +336,7 @@ lake exe uniquant-cli 529
 * **Step 187 – Discrete Hadamard Quantum-Walk Unitarity:** Proves exact bit-level norm conservation $(\psi_L+\psi_R)^2 + (\psi_L-\psi_R)^2 = 2(\psi_L^2+\psi_R^2)$ across single and multi-step discrete quantum walks without renormalization.
 * **Step 188 – Tellegen's Graph Power Conservation Theorem:** Proves $\sum_e (H_{\mathrm{dst}(e)} - H_{\mathrm{src}(e)})\,Q_e = 0$ on arbitrary Kirchhoff-balanced networks, unifying electrical grids and hydraulic pipe systems.
 * **Step 189 – MHD Alfvén Waves & Elsässer Energy Conservation:** Proves exact magnetohydrodynamic energy conservation $(u+b)^2 + (u-b)^2 = 2(u^2+b^2)$ and positive Alfvén speed ($\rho v_A^2 = B_0^2$) in conducting fluids.
-* **Step 190 – Universal Multi-Physics Synthesis (`Step190`):** Consolidates the subsonic aerodynamics, Fourier heat, acoustics, Maxwell scattering, quantum walk, and MHD theorems (`Steps 181–189`, `0 sorry`) under standard axioms.
+* **Step 190 – Universal Multi-Physics Synthesis (`Step190`):** Consolidates the unbounded integer transport, Fourier heat, acoustics, Maxwell scattering, quantum walk, and MHD theorems (`Steps 181–189`, `0 sorry`) under standard axioms.
 
 ### 35. Geophysical Fluid Dynamics, Green's Shoaling & Carnot Bounds (`Steps 191–195`)
 * **Step 191 – Hydrostatic Head Difference & Boussinesq Buoyancy:** Proves exact integer linearity for stratified hydrostatic pressure differences $\rho(h_1 - h_2) = \rho h_1 - \rho h_2$ and Boussinesq buoyancy forcing.
