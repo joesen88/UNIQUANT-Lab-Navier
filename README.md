@@ -1,3 +1,3 @@
 
-### 61–63. Combinatorics, 350-Step Milestone & Cryptography (`Steps 341–355`)
-* **Steps 341–355 & `code/benchmark_1512.py`:** Verifies mathematical proofs and cryptographic modules (`Step355`, `0 sorry`, `352 / 352` active modules).
+### 61–64. Combinatorics, Cryptography & Signal Processing (`Steps 341–360`)
+* **Steps 341–360 & `code/benchmark_1512.py`:** Proves combinatorics, 350-step masterworks, Diffie–Hellman, Shamir secret sharing, Wilson primes, rolling hashes, 4-point DFT orthogonality, PID equilibrium stability, Kalman variance contraction, and 5-point Savitzky–Golay linear preservation (`Step360`, `0 sorry`, `357 / 357` active modules).
