@@ -35,4 +35,6 @@ Case & Role & RMSE [$\mathrm{Lq}$] & RMSE [mm] & Case & Role & RMSE [$\mathrm{Lq
 \end{center}
 \section{Goldstein--Kac Wave-Packet Kernel}
 In channels and oceans, the bidirectional packet walk $(a^+,a^-)$ with reversal probability $p=\frac{1}{2}(1-e^{-r\Delta t})$ realizes the exact Kolmogorov transition law (\texttt{Step149}, \texttt{Step158}) and laminar impedance scattering (\texttt{Step147}, \texttt{Step154}).
+\section{Exact Integer 3D Lattice Core (Denominator 1512) and Multi-Species Transport}
+In \texttt{Step162}--\texttt{Step165}, we formalize the 27-velocity (13-axis) integer flip core with denominator $1512 = 7\cdot 216$ and symmetric remainder rounding $R_i^{\mathrm{new}} \in [-756, 756)$, proving bit-exact conservation $1512\sum g_i + \sum R_i^{\mathrm{new}} = \sum z_i$ under 3D streaming and wall bounce-back. On a $24\times 11\times 5$ channel with a cylindrical pier, laminar Venturi acceleration ($10 \to 34 \to 16$) emerges with zero conservation error. Coupled as a passive second species ($D_{\mathrm{core}} = 1/6$, $77\,\mathrm{ppm}$ quantum) on the 308-cell Elbe estuary, the brackish boundary ($0.5\,\mathrm{PSU}$) forms naturally between Brunsb\"uttel ($2.69\,\mathrm{PSU}$) and Brokdorf/Gl\"uckstadt ($0.52/0.50\,\mathrm{PSU}$).
 \end{document}
