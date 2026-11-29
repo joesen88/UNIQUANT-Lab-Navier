@@ -87,21 +87,16 @@ Evaluated against a 150-digit arbitrary-precision `Decimal` ground truth ($\Delt
 * **Causal Records & Falsifiability (`Step06, Step12, Step13`):** Proves logical predicate transport, bit-capacity bounds (`n <= b`), shift-invariance of epoch-anchored timelines, and falsifiability soundness without post-hoc parameter retuning.
 
 ### 3. Verified Hydrodynamics V5, Integer Solvers & C++/CUDA Kernels (`Steps 11, 15–16, 19, 21–30, 32–35, 37–40`)
-* **Verified CLI Engine & Blueprint (`Step15, Step16`):** Kompiliert eine ausführbare Datei (`uniquant-cli`), deren rationale Integer-Ausgabe formal bewiesen mit mathematischen Definitionen übereinstimmt, begleitet von einer interaktiven HTML-Proof-Blueprint.
-* **Exact Conservation & Trapezoidal Geometry (`Step11, Step22, Step24, Step29, Step38`):** Beweist diskrete teleskopierende Massenerhaltung, abzugsfreie trapezförmige Tiefeninversion, hydrostatische Flächenmomente, CFL-Zeitschritt-Positivität und linienbasierte Stationsinterpolation.
-* **Tridiagonal M-Matrix Integer Solver (`Step19, Step27, Step28`):** Beweist strikte Zeilendominanz, Invarianz bei dyadischer Gitterverfeinerung, garantierte $L_\infty$-Fehlerschranken sowie Halbrunden-Stagnationsschutz.
-* **Donor-Limited Volume Ledger (`Step21, Step26`):** Beweist proportionale Geberzuordnung ohne Bestandsüberziehung, strikte Kontraktions-Sicherheitsmargen und null Rückstand bei blockierten Transfers.
-* **Bit-Exact Multi-Limb & GPU Kernel Contracts (`Step21, Step23, Step25, Step32, Step37`):** Beweist Eindeutigkeit der kanonischen Volumeneingrenzung über CPU/CUDA hinweg, wurzelfreie RMS-Verstärkungsschutzmechanismen und überlaufrefreie 128/256-Bit-Arithmetik.
-* **Convex Optimization & Two-Phase Physics (`Step33, Step34, Step35, Step39, Step40`):** Beweist strikte Konvexität von Ridge-QP-Hessianen, Polytop-Äquivalenz von L1-Nebenbedingungen, gekoppelte Sedimentmassenerhaltung und Rusanov-Gleichgewichtsfluxkonsistenz.
+* **Verified CLI Engine & Blueprint (`Step15, Step16`):** Compiles a standalone executable (`uniquant-cli`) whose rational integer output is formally proven to match mathematical definitions, accompanied by an interactive HTML proof blueprint.
+* **Exact Conservation & Trapezoidal Geometry (`Step11, Step22, Step24, Step29, Step38`):** Proves discrete telescoping mass conservation, subtraction-free trapezoidal depth inversion, hydrostatic area moments, CFL time-step positivity, and line-based station interpolation.
+* **Tridiagonal M-Matrix Integer Solver (`Step19, Step27, Step28`):** Proves strict row dominance, invariance under dyadic grid refinement, guaranteed $L_\infty$ error bounds, and half-rounding stagnation protection.
+* **Donor-Limited Volume Ledger (`Step21, Step26`):** Proves proportional donor allocation without inventory overdraft, strict contraction safety margins, and zero backlog on blocked transfers.
+* **Bit-Exact Multi-Limb & GPU Kernel Contracts (`Step21, Step23, Step25, Step32, Step37`):** Proves uniqueness of canonical volume bracketing across CPU/CUDA, square-root-free RMS gain guards, and overflow-free 128/256-bit arithmetic.
+* **Convex Optimization & Two-Phase Physics (`Step33, Step34, Step35, Step39, Step40`):** Proves strict convexity of Ridge-QP Hessians, polytope equivalence of L1 constraints, coupled sediment mass conservation, and Rusanov equilibrium flux consistency.
 
 ### 4. Corpus Calibration, Historical Calendars & Decipherment Theory (`Steps 20, 31, 36`)
-* **Stylometry & Ancient Calendars (`Step20`):** Beweist die exakte Aufhebung des Korpus-Mittelwerts in Burrows'-Delta-Z-Score-Differenzen, den 820-Zustands-Konsonantensequenzraum, den altägyptischen 365-Tage-Kalender sowie synodische Beat-Perioden-Identitäten.
-* **Minimal Hitting Sets & Shannon Unicity (`Step31, Step36`):** Beweist kombinatorisch, dass exakt 6 Tests ausreichen, um alle 9 alternativen Hypothesen zu widerlegen, und verifiziert den gemeinsamen Nenner 120 für Lineare-A-Bruchzeichen sowie Monotonieschranken für Shannons Eindeutigkeitsdistanz.
-
----
-
-
----
+* **Stylometry & Ancient Calendars (`Step20`):** Proves exact cancellation of the corpus mean in Burrows' Delta z-score differences, the 820-state consonant sequence space, the ancient Egyptian 365-day calendar, and synodic beat-period identities.
+* **Minimal Hitting Sets & Shannon Unicity (`Step31, Step36`):** Proves combinatorially that exactly 6 tests suffice to falsify all 9 alternative hypotheses, and verifies the common denominator `120` for Linear A fraction signs as well as monotonicity bounds for Shannon's unicity distance.
 
 ## Core Philosophy: Integer-First & Exact Scientific Computing
 
@@ -147,10 +142,10 @@ lake exe uniquant-cli 529
 
 ## Repository Structure
 
-* `lean4/UniquantProofs/Step01_*.lean` – `Step204_*.lean`: Die 201 kernel-verifizierten Lean-4-Beweismodule.
-* `blueprint/index.html`: Interaktive visuelle Abhängigkeitsübersicht der Beweisarchitektur.
-* `code/`: Differenzialtest- und Übersetzungsskripte (`differential_test.py`).
-* `.github/workflows/`: Automatisierte Continuous Integration (CI), die jeden Commit mit `lake build` überprüft.
+* `lean4/UniquantProofs/Step01_*.lean` – `Step204_*.lean`: The 332 kernel-verified Lean 4 proof modules.
+* `blueprint/index.html`: Interactive visual dependency overview of the proof architecture.
+* `code/`: Differential testing, CUDA 128-bit benchmarks, and translation scripts (`differential_test.py`).
+* `.github/workflows/`: Automated Continuous Integration (CI) verifying every commit with `lake build`.
 
 ## Extended Multi-Physics, Coastal Hydraulics & Celestial Mechanics (`Steps 171–204`)
 
