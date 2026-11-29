@@ -141,4 +141,15 @@ CUDA128 (8\,GB) & $9.9\cdot 10^{10}$ steps & $46.83\,\mathrm{s}$ & $2.12\,\mathr
 \includegraphics[width=0.95\textwidth]{fig_rtx5070_benchmarks.pdf}
 \caption{RTX~5070 throughput (A) and Lyapunov prediction horizon (B).}
 \end{figure}
+\section{Conclusion and Future Work}
+We have demonstrated that reformulating fluid dynamics and chaotic dynamical systems on exact rational time grids ($q = 75/1012\,\mathrm{s}$) and integer collision lattices ($\text{denominator} = 1512$) eliminates floating-point drift while preserving high GPU throughput. Across $397$ machine-verified Lean~4 modules ($0$ \texttt{sorry}) and native 128-bit CUDA kernels on an NVIDIA RTX~5070, our framework achieves $918.7\text{--}936.7\,\mathrm{MLUPS}$ over $219.5\times 10^9$ 3D cell updates ($9.48\,\mathrm{GB}$ VRAM) with exact $0\,\mathrm{LSB}$ mass conservation, alongside $2.12\,\mathrm{GSteps/s}$ and $0\,\mathrm{LSB}$ CPU--GPU parity on the Lorenz attractor. Future work will extend the verified 1512 integer core to multi-GPU domain decomposition and coupled ocean--atmosphere boundary layers.
+
+\begin{thebibliography}{9}
+\bibitem{anders2026navier} J.~C. Anders, \emph{UNIQUANT-Lab-Navier: Machine-Verified 3D Navier-Stokes, CUDA 128-Bit Solvers \& Lean 4 Proofs}, Zenodo Software Archive, DOI: \texttt{10.5281/zenodo.24663087} (2026).
+\bibitem{anders2026formal} J.~C. Anders, \emph{UNIQUANT-Formal: Machine-Verified Mathematics \& Scientific Computing in Lean 4}, Zenodo Software Archive, DOI: \texttt{10.5281/zenodo.24629562} (2026).
+\bibitem{anders2026uniquant23} J.~C. Anders, \emph{UNIQUANT: Uniform and Orderly Motions, Exact Time Quantization, and Discrete Scientific Computing}, Zenodo Research Archive, DOI: \texttt{10.5281/zenodo.24570873} (2026).
+\bibitem{lorenz1963} E.~N. Lorenz, Deterministic nonperiodic flow, \emph{Journal of the Atmospheric Sciences} \textbf{20}(2), 130--141 (1963).
+\bibitem{kruger2017} T.~Kr\"uger et al., \emph{The Lattice Boltzmann Method: Principles and Practice}, Springer (2017).
+\end{thebibliography}
+
 \end{document}

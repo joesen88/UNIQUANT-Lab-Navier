@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.11.29)  29 NOV 2026 23:42
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.11.29)  29 NOV 2026 23:44
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -379,18 +379,26 @@ Package pdftex.def Info: fig_rtx5070_benchmarks.pdf  used on input line 141.
 
 LaTeX Warning: `h' float specifier changed to `ht'.
 
-[8] [9 <./fig_rtx5070_benchmarks.pdf>] (./timeless_probabilistic_3d_theory.aux)
+
+Overfull \hbox (9.74423pt too wide) in paragraph at lines 145--146
+\OT1/cmr/m/n/10.95 ($9\OML/cmm/m/it/10.95 :\OT1/cmr/m/n/10.95 48 []$ VRAM) with
+ ex-act $0 []$ mass con-ser-va-tion, along-side $2\OML/cmm/m/it/10.95 :\OT1/cmr
+/m/n/10.95 12 []$
+ []
+
+[8] [9 <./fig_rtx5070_benchmarks.pdf>] [10]
+(./timeless_probabilistic_3d_theory.aux)
  ***********
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-01-22>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 2769 strings out of 476182
- 40836 string characters out of 5795594
- 1936975 words of memory out of 5000000
- 24756 multiletter control sequences out of 15000+600000
- 568634 words of font info for 78 fonts, out of 8000000 for 9000
+ 2778 strings out of 476182
+ 41016 string characters out of 5795594
+ 1937975 words of memory out of 5000000
+ 24764 multiletter control sequences out of 15000+600000
+ 568980 words of font info for 79 fonts, out of 8000000 for 9000
  14 hyphenation exceptions out of 8191
  57i,10n,65p,998b,245s stack positions out of 10000i,1000n,20000p,200000b,200000s
  </home/joe/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/tcrm1095.600pk
@@ -409,14 +417,15 @@ usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb></usr/shar
 e/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/share/texl
 ive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb></usr/share/texlive/tex
 mf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb></usr/share/texlive/texmf-dist
-/fonts/type1/public/amsfonts/cm/cmtt10.pfb></usr/share/texlive/texmf-dist/fonts
-/type1/public/amsfonts/cm/cmtt12.pfb></usr/share/texlive/texmf-dist/fonts/type1
-/public/amsfonts/symbols/msbm10.pfb>
-Output written on timeless_probabilistic_3d_theory.pdf (9 pages, 319508 bytes).
-
+/fonts/type1/public/amsfonts/cm/cmti10.pfb></usr/share/texlive/texmf-dist/fonts
+/type1/public/amsfonts/cm/cmtt10.pfb></usr/share/texlive/texmf-dist/fonts/type1
+/public/amsfonts/cm/cmtt12.pfb></usr/share/texlive/texmf-dist/fonts/type1/publi
+c/amsfonts/symbols/msbm10.pfb>
+Output written on timeless_probabilistic_3d_theory.pdf (10 pages, 341829 bytes)
+.
 PDF statistics:
- 346 PDF objects out of 1000 (max. 8388607)
- 102 compressed objects within 2 object streams
+ 354 PDF objects out of 1000 (max. 8388607)
+ 107 compressed objects within 2 object streams
  0 named destinations out of 1000 (max. 500000)
  16 words of extra memory for PDF output out of 10000 (max. 10000000)
 
