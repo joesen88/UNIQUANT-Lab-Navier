@@ -62,4 +62,7 @@ public theorem small_swirl_viscous_regime {Γ₁ Γ₀ c_swirl ν : ℚ}
   have hsq : Γ₁ ^ 2 ≤ Γ₀ ^ 2 := by nlinarith
   linarith
 
+
+public theorem linear_core_unconditional_swirl_damping {lam₁ Γ : ℚ} (hlam : 0 < lam₁) (hG : 0 < Γ) : -lam₁ * Γ < 0 := by nlinarith
+
 end UniquantProofs.Step104

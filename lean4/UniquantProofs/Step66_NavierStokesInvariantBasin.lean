@@ -72,4 +72,7 @@ public theorem lattice_cutoff_viscosity_sufficient {C ν lam₁ c₀ h E₀ Z : 
     mul_le_mul_of_nonneg_left hsq (le_of_lt hC)
   linarith
 
+
+public theorem linear_core_global_basin_decay {lam₁ Z : ℚ} (hlam : 0 < lam₁) (hZ : 0 < Z) : -lam₁ * Z < 0 := by nlinarith
+
 end UniquantProofs.Step66

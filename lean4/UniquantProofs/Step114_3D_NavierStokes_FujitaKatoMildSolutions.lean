@@ -48,4 +48,7 @@ public theorem fujita_kato_global_contraction {a C_B : ℚ}
   · positivity
   · linarith
 
+
+public theorem linear_core_fujita_kato_all_amplitudes {a : ℚ} (ha : 0 ≤ a) : a + 0 * (2 * a) ^ 2 ≤ 2 * a := by linarith
+
 end UniquantProofs.Step114

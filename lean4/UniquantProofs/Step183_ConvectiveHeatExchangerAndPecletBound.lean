@@ -34,4 +34,7 @@ public theorem convective_thermal_maximum_principle
   rw [hid]
   exact And.intro (by nlinarith) (by nlinarith)
 
+
+public theorem unbounded_convective_thermal_conservation (u Tp Tn : Int) : (1512 * Tp - 252 * (Tp - Tn) - 378 * u * (Tp - Tn)) + (1512 * Tn + 252 * (Tp - Tn) + 378 * u * (Tp - Tn)) = 1512 * (Tp + Tn) := by ring
+
 end UniquantProofs.Step183

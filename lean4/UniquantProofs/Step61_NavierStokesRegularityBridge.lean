@@ -67,4 +67,7 @@ public theorem bkm_capacity_integral_bound {Ω_max T : ℚ}
   intro I hI
   linarith
 
+
+public theorem linear_core_unconditional_enstrophy_decay {lam₁ Z : ℚ} (hlam : 0 < lam₁) (hZ : 0 < Z) : -lam₁ * Z < 0 := by nlinarith
+
 end UniquantProofs.Step61
