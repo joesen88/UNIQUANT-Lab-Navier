@@ -47,7 +47,7 @@ if __name__ == "__main__":
     steps = 1600  # t_end ≈ 14.82 s
     t_end = steps * (Q_NUM / (Q_DEN * sub_div))
     t_eval = np.linspace(0, t_end, steps + 1)
-    y0 = [1.0, 1.0, 1.0]  # Startwerte
+    y0 = [1.0, 1.0, 1.0]
 
     # 1. Ground Truth (DOP853)
     ref = solve_ivp(
@@ -76,5 +76,6 @@ if __name__ == "__main__":
     rmse_rk45 = np.sqrt(np.mean((ref.y - rk45.y) ** 2))
     rmse_uq = np.sqrt(np.mean((ref.y - uq_traj) ** 2))
 
-    print(f"SciPy RK45       | Zeit: {time_rk45:.4f}s | RMSE: {rmse_rk45:.3e}")
-    print(f"UNIQUANT Python  | Zeit: {time_uq:.4f}s | RMSE: {rmse_uq:.3e}")
+    print(f"SciPy RK45       | Zeit: {time_rk45:.6f}s | RMSE: {rmse_rk45:.3e}")
+    print(f"UNIQUANT Python  | Zeit: {time_uq:.6f}s | RMSE: {rmse_uq:.3e}")
+    print(f"Endzustand UQ    | x={xi/SCALE:.6f}, y={yi/SCALE:.6f}, z={zi/SCALE:.6f}")
