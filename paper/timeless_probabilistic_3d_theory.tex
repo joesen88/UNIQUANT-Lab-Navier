@@ -54,20 +54,7 @@ In \texttt{Step185}, we prove exact wave-energy conservation across arbitrary im
 In \texttt{Step187}--\texttt{Step190}, we prove exact discrete Hadamard quantum-walk unitarity ($(\psi_L+\psi_R)^2+(\psi_L-\psi_R)^2 = 2(\psi_L^2+\psi_R^2)$), Tellegen's graph power conservation ($\sum_e (H_{\mathrm{dst}}-H_{\mathrm{src}})Q_e = 0$) across electrical and hydraulic networks, and magnetohydrodynamic Alfv\'en Els\"asser energy conservation ($(u+b)^2+(u-b)^2 = 2(u^2+b^2)$).
 \section{Geophysical Fluid Dynamics, Carnot Bounds, and Bicentennial Synthesis (\texttt{Step191}--\texttt{Step200})}
 In \texttt{Step191}--\texttt{Step200}, we complete the 200-step formalization with exact proofs of hydrostatic buoyancy, Coriolis zero-work orthogonality ($u_x f u_y - u_y f u_x = 0$), geostrophic and Ekman orthogonality, Green's tsunami shoaling ($A^4 h = \mathrm{const}$), the Carnot work bound ($W T_h \le Q_h(T_h-T_c)$), Kepler's third law, Bernoulli--Venturi pressure drop, Archimedes buoyancy, and Froude/Reynolds similarity scaling.
-\begin{table}
-\centering
-\caption{Deterministic chaos prediction horizon (Lyapunov time, $\|\Delta\mathbf{x}\|_2 > 1.0$) against a 150-digit \texttt{Decimal} ground truth ($\Delta t = q/16$).}
-\begin{tabular}{llrr}
-\toprule
-\textbf{Arithmetic Format} & \textbf{Precision / Scale} & \textbf{Horizon} & \textbf{Gain vs.\ \texttt{float64}} \\
-\midrule
-IEEE-754 \texttt{float32} & 24-bit significand ($\sim 7$ digits) & $21.31\,\mathrm{s}$ & $-48.5\%$ \\
-IEEE-754 \texttt{float64} & 53-bit significand ($\sim 16$ digits) & $41.38\,\mathrm{s}$ & Baseline \\
-UNIQUANT 128-Bit & Fixed-point $\mathrm{SCALE} = 10^{18}$ & $44.68\,\mathrm{s}$ & $+8.0\%$ \\
-UNIQUANT 256-Bit / Int & Fixed-point $\mathrm{SCALE} = 10^{30}$ & $\mathbf{77.93\,\mathrm{s}}$ & $\mathbf{+88.3\%}$ \\
-\bottomrule
-\end{tabular}
-\end{table}
+
 
 \begin{figure}[htbp]
 \centering
