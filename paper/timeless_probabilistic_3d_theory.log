@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.11.29)  29 NOV 2026 05:49
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.11.29)  29 NOV 2026 05:57
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -242,6 +242,11 @@ Overfull \hbox (22.79884pt too wide) in paragraph at lines 45--46
 /cmtt/m/n/10.95 float32\OT1/cmr/m/n/10.95 ), and Quant CFL/viscosity
  []
 
+
+Overfull \hbox (3.57625pt too wide) in paragraph at lines 46--46
+[]\OT1/cmr/bx/n/14.4 Scope, Sub-sonic Mach Bound, and Re-pro-ducibil-
+ []
+
 [3] (./timeless_probabilistic_3d_theory.aux)
  ***********
 LaTeX2e <2023-11-01> patch level 1
@@ -275,7 +280,7 @@ mf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb></usr/share/texlive/texmf-dist
 /fonts/type1/public/amsfonts/cm/cmtt10.pfb></usr/share/texlive/texmf-dist/fonts
 /type1/public/amsfonts/cm/cmtt12.pfb></usr/share/texlive/texmf-dist/fonts/type1
 /public/amsfonts/symbols/msbm10.pfb>
-Output written on timeless_probabilistic_3d_theory.pdf (3 pages, 224557 bytes).
+Output written on timeless_probabilistic_3d_theory.pdf (3 pages, 226018 bytes).
 
 PDF statistics:
  114 PDF objects out of 1000 (max. 8388607)
