@@ -4,6 +4,7 @@
 \title{Timeless Linear Laminar Dynamics and Probabilistically Weighted 3D Force-Momentum Equilibria: Formal Verification in Lean 4 and Empirical Validation on the Elbe Estuary}
 \author{J. C. Anders}
 \date{November 2026}
+\usepackage{graphicx}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -49,10 +50,10 @@ In \texttt{Step181}, we prove the exact aerodynamic validity threshold $24\,|c_i
 In \texttt{Step182}--\texttt{Step183}, we prove the discrete Fourier conduction law ($\Delta q = -504\,\Delta T$), exact thermal energy conservation, and the strict discrete maximum principle ($1512\,T_{\min} \le z \le 1512\,T_{\max}$) for convective heat exchangers up to $\mathrm{Pe} \le 2$. Finally, \texttt{Step184} derives the exact D3Q27 lattice speed of sound $c_s^2 = 72/216 = 1/3$ and lossless acoustic wave energy conservation.
 \section{Impedance Scattering, Maxwell Energy, and Hemodynamics (\texttt{Step185}--\texttt{Step186})}
 In \texttt{Step185}, we prove exact wave-energy conservation across arbitrary impedance steps $Z_1 \to Z_2$ ($Z_2(Z_2-Z_1)^2 + Z_1(2Z_2)^2 = Z_2(Z_1+Z_2)^2$) together with the discrete Maxwell--Poynting Riemann decomposition $(E+H)^2+(E-H)^2 = 2(E^2+H^2)$. Finally, \texttt{Step186} extends the integer framework to Moens--Korteweg arterial pulse waves ($2\rho R c^2 = E h$) and stoichiometric reaction-diffusion mass conservation.
-\section{Quantum Walks, Tellegen Networks, and MHD Alfv\x27en Waves (\texttt{Step187}--\texttt{Step190})}
-In \texttt{Step187}--\texttt{Step190}, we prove exact discrete Hadamard quantum-walk unitarity ($(\psi_L+\psi_R)^2+(\psi_L-\psi_R)^2 = 2(\psi_L^2+\psi_R^2)$), Tellegen\x27s graph power conservation ($\sum_e (H_{\mathrm{dst}}-H_{\mathrm{src}})Q_e = 0$) across electrical and hydraulic networks, and magnetohydrodynamic Alfv\x27en Els\"asser energy conservation ($(u+b)^2+(u-b)^2 = 2(u^2+b^2)$).
+\section{Quantum Walks, Tellegen Networks, and MHD Alfv'en Waves (\texttt{Step187}--\texttt{Step190})}
+In \texttt{Step187}--\texttt{Step190}, we prove exact discrete Hadamard quantum-walk unitarity ($(\psi_L+\psi_R)^2+(\psi_L-\psi_R)^2 = 2(\psi_L^2+\psi_R^2)$), Tellegen's graph power conservation ($\sum_e (H_{\mathrm{dst}}-H_{\mathrm{src}})Q_e = 0$) across electrical and hydraulic networks, and magnetohydrodynamic Alfv'en Els\"asser energy conservation ($(u+b)^2+(u-b)^2 = 2(u^2+b^2)$).
 \section{Geophysical Fluid Dynamics, Carnot Bounds, and Bicentennial Synthesis (\texttt{Step191}--\texttt{Step200})}
-In \texttt{Step191}--\texttt{Step200}, we complete the 200-step formalization with exact proofs of hydrostatic buoyancy, Coriolis zero-work orthogonality ($u_x f u_y - u_y f u_x = 0$), geostrophic and Ekman orthogonality, Green\x27s tsunami shoaling ($A^4 h = \mathrm{const}$), the Carnot work bound ($W T_h \le Q_h(T_h-T_c)$), Kepler\x27s third law, Bernoulli--Venturi pressure drop, Archimedes buoyancy, and Froude/Reynolds similarity scaling.
+In \texttt{Step191}--\texttt{Step200}, we complete the 200-step formalization with exact proofs of hydrostatic buoyancy, Coriolis zero-work orthogonality ($u_x f u_y - u_y f u_x = 0$), geostrophic and Ekman orthogonality, Green's tsunami shoaling ($A^4 h = \mathrm{const}$), the Carnot work bound ($W T_h \le Q_h(T_h-T_c)$), Kepler's third law, Bernoulli--Venturi pressure drop, Archimedes buoyancy, and Froude/Reynolds similarity scaling.
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=\textwidth]{fig_uniquant_benchmarks.pdf}
@@ -64,5 +65,9 @@ In \texttt{Step191}--\texttt{Step200}, we complete the 200-step formalization wi
 \caption{Global ocean validation across (A) 37 Pacific NOAA DART tsunami buoys (Tohoku 2011 and Illapel 2015, $7.6\,\mathrm{min}$ RMS), (B) 12h global volume drift vs.\ floating-point solvers ($0$ vs.\ $82{,}821\,\mathrm{m}^3$), and (C) 50/50 potential--kinetic virial equipartition.}
 \end{figure}
 \section{Coastal Storm Surge and Estuarine Stratification (\texttt{Step201}--\texttt{Step204})}
-Finally, \texttt{Step201}--\texttt{Step204} formalize North Sea and Elbe storm-surge wind setup ($\rho g h \,\Delta H = k_w \tau_w L$), total surge-barrier reflection ($q_{\mathrm{inc}}+q_{\mathrm{ref}}=0$), stable salt-wedge stratification, and Ch\x27ezy bed-shear stability.
+Finally, \texttt{Step201}--\texttt{Step204} formalize North Sea and Elbe storm-surge wind setup ($\rho g h \,\Delta H = k_w \tau_w L$), total surge-barrier reflection ($q_{\mathrm{inc}}+q_{\mathrm{ref}}=0$), stable salt-wedge stratification, and Ch'ezy bed-shear stability.
+\input{section_steps_205_340}
+
+\input{section_rtx5070_benchmarks}
+
 \end{document}
