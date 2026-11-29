@@ -114,7 +114,7 @@ lake exe uniquant-cli 529
 
 ## Repository Structure
 
-* `lean4/UniquantProofs/Step01_*.lean` – `Step204_*.lean`: Die 40 kernel-verifizierten Lean-4-Beweismodule.
+* `lean4/UniquantProofs/Step01_*.lean` – `Step204_*.lean`: Die 201 kernel-verifizierten Lean-4-Beweismodule.
 * `blueprint/index.html`: Interaktive visuelle Abhängigkeitsübersicht der Beweisarchitektur.
 * `code/`: Differenzialtest- und Übersetzungsskripte (`differential_test.py`).
 * `.github/workflows/`: Automatisierte Continuous Integration (CI), die jeden Commit mit `lake build` überprüft.
