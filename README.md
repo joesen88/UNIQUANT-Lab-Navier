@@ -93,7 +93,7 @@ Every theorem in `UNIQUANT-Formal` corresponds directly to concrete equations an
 | **`Step19`, `Step21`, `Step26` – `Step28`, `Step32`, `Step37`** | `elbe_v5_core.h`, `elbe_v5_cpu.cpp`, `quant_integer_ledger.py`, `quant_integer_solver.py`, `quant_norm_v1.h` | 128/256-bit arithmetic, 16-byte GPU alignment, canonical `invert_volume` bracketing, backlog-free donor ledger, M-matrix `ℓ∞` error bounds, dyadic `K ← 2K`, `NEAREST_EVEN` & `TOWARD_ZERO` |
 | **`Step22` – `Step25`, `Step29` – `Step30`, `Step33` – `Step35`, `Step38` – `Step40`** | `quant_native_solver.cpp`, `fit_phase_targets_quant.py`, `quant_integer_training.py`, `quant_integer_diagnostics.py`, `quant_storage_grid.py` | Hydrostatic moments, CFL positivity, cut-cell integrals, Rusanov flux, two-phase sediment balance, Ridge-QP convexity, L1 polytope, squared RMS guards, CUSUM, lag-shift recovery |
 | **`Step41` -- `Step170`** | `lattice3d_1512_simulator.py`, *3D Linear Core* | Exact integer 1512 D3Q27 solver, M-matrix dominance, global 3D ledger, blow-up exclusion |
-| **`Step171` -- `Step204`** | `generate_paper_figures.py`, `verify_all.sh` | Boltzmann contraction (`6/7`), `Ma <= 0.505`, 37 DART buoys, 500kyr Berger pointers, Fourier heat, Maxwell, quantum walks, storm surge |
+| **`Step171` -- `Step204`** | `generate_paper_figures.py`, `verify_all.sh` | Boltzmann contraction (`6/7`), `unbounded integer arithmetic (unsigned packets for u <= 7/24)`, 37 DART buoys, 500kyr Berger pointers, Fourier heat, Maxwell, quantum walks, storm surge |
 | **`Step20`, `Step31`, `Step36`** | *Calibrate Before You Decipher*, `anker_test.py` | Burrows' Delta mean cancellation, `820`-state consonant coding, 365-day Egyptian calendar, 6-test minimal hitting sets (`10×11` matrix), Linear A denominator `120`, Shannon unicity distance |
 
 ## Quick Start & Independent Verification
@@ -121,7 +121,7 @@ lake exe uniquant-cli 529
 
 ## Extended Multi-Physics, Coastal Hydraulics & Celestial Mechanics (`Steps 171–204`)
 
-* **Discrete Boltzmann Contraction & Laminar Stability (`Steps 171, 181`):** Exact shear contraction (`1296/1512 = 6/7`) and aerodynamic subsonic Mach bound (`Ma <= 0.505`, `24 * |c * m| <= 7 * N`).
+* **Discrete Boltzmann Contraction & Laminar Stability (`Steps 171, 181`):** Exact shear contraction (`1296/1512 = 6/7`) and aerodynamic subsonic Mach bound (`unbounded integer arithmetic (unsigned packets for u <= 7/24)`, `24 * |c * m| <= 7 * N`).
 * **Global Tsunami Reciprocity, Power Law & Ocean Virial Equipartition (`Steps 172, 174–175, 194`):** Exact path reciprocity, `r^(-3/4)` transverse decay, Green's shoaling law (`A^4 * h = const`), `50/50` potential–kinetic virial equipartition, and `0` volume drift across `37` NOAA DART buoys (`7.6 min` RMS).
 * **500,000-Year Rational Celestial Mechanics & Calendars (`Steps 173, 178–180, 196`):** Drift-free 19-pointer Berger planetary engine (`±1/2 q` zero crossings), Maya Calendar Round (`22,127,339,520 q`), Hebrew Molad (`1,549,236,392 / 45 q`), and Kepler's 3rd Law.
 * **Thermodynamics, Acoustics, Maxwell Scattering & Quantum Walks (`Steps 182–190, 195`):** Discrete Fourier conduction (`-504 dT`), convective heat-exchanger maximum principle (`Pe <= 2`), Carnot work bound, D3Q27 speed of sound (`c_s^2 = 1/3`), impedance scattering energy conservation, Moens–Korteweg pulse waves, Hadamard quantum-walk unitarity, Tellegen network power conservation, and MHD Alfvén waves.
@@ -325,7 +325,7 @@ lake exe uniquant-cli 529
 * **Step 180 – Complete UNIQUANT Capstone (`Step180`):** Unifies the fluid contraction, tsunami reciprocity, Berger pointers, and historical calendar theorems (`Steps 171–179`, `0 sorry`) into one kernel-verified capstone.
 
 ### 33. Subsonic Mach Bound, Heat Conduction, Acoustics & Maxwell Scattering (`Steps 181–185`)
-* **Step 181 – Subsonic Aerodynamic Mach Bound (`Ma <= 0.505`):** Proves the exact positivity inequality $24\,|c \cdot m| \le 7\,N$ (`0 <= aeroOpposite1512`), sharply delimiting the subsonic laminar domain from compressible shock regimes.
+* **Step 181 – Unbounded Integer Conservation & Signed/Unsigned Packet Regime (`unbounded integer arithmetic (unsigned packets for u <= 7/24)`):** Proves the exact positivity inequality $24\,|c \cdot m| \le 7\,N$ (`0 <= aeroOpposite1512`), sharply delimiting the subsonic laminar domain from compressible shock regimes.
 * **Step 182 – Discrete Fourier Heat Conduction Law (`-504 dT`):** Proves exact integer thermal energy conservation and the discrete Fourier conduction flux $\Delta q = -504\,(T_+ - T_-)$ on the `1512` grid.
 * **Step 183 – Convective Heat Exchanger & Péclet Maximum Principle (`Pe <= 2`):** Proves strict discrete temperature bounds ($1512\,T_{\min} \le z \le 1512\,T_{\max}$) for advective–diffusive heat exchangers up to $|u| \le 2$.
 * **Step 184 – Exact D3Q27 Lattice Speed of Sound (`c_s^2 = 1/3`):** Derives the exact integer velocity-moment ratio $c_s^2 = 72/216 = 1/3$ and lossless acoustic wave energy conservation ($p_+^2 + p_-^2 = \mathrm{const}$).
