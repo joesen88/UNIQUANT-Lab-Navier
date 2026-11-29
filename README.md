@@ -45,7 +45,9 @@ Evaluated against standard IEEE-754 solvers (`SciPy RK45`, `LSODA`, `DOP853`, an
 | **UNIQUANT C++128 (1 Core)** | $10^8$ steps ($t = 926{,}383\,\mathrm{s}$) | **5.81 s** | **17.2 MSteps/s** | **$\langle z \rangle = 23.5498$** (Lit: `23.55`), $r_{\max}=52.53$ |
 | **UNIQUANT C++128 (16-Core OMP)** | $10^4$ trajs $\times 10^4$ steps | **0.70 s** | **142.1 MSteps/s** | Synchronous rational lockstep |
 | **Native CUDA `float64` (RTX 5070)** | $10^5$ trajs $\times 10^4$ steps ($10^9$) | 200.62 ms | 4.98 GSteps/s | **35.29** CPU–GPU self-divergence |
-| **UNIQUANT CUDA128 (RTX 5070)** | **$1.65 \times 10^8$ trajs** ($7.92\,\mathrm{GB}$ VRAM) | **46.83 s** | **2.12 GSteps/s** | **0 LSB** CPU–GPU parity ($\langle z \rangle = 23.5569$) |
+| **UNIQUANT CUDA128 (RTX 5070)** | $10^5$ trajs $\times 10^4$ steps ($10^9$) | **521.32 ms** | **1.92 GSteps/s** | **0 LSB** CPU–GPU parity ($\langle z \rangle = 23.5569$) |
+
+| **UNIQUANT CUDA128 (8 GB VRAM)** | $1.65 \times 10^8$ trajs $\times 600$ steps ($9.9 \times 10^{10}$) | **46.83 s** | **2.12 GSteps/s** | **0 LSB** sustained peak throughput |
 
 ### Deterministic Chaos Prediction Horizon (Lyapunov Time)
 
