@@ -50,10 +50,25 @@ In \texttt{Step181}, we prove the exact aerodynamic validity threshold $24\,|c_i
 In \texttt{Step182}--\texttt{Step183}, we prove the discrete Fourier conduction law ($\Delta q = -504\,\Delta T$), exact thermal energy conservation, and the strict discrete maximum principle ($1512\,T_{\min} \le z \le 1512\,T_{\max}$) for convective heat exchangers up to $\mathrm{Pe} \le 2$. Finally, \texttt{Step184} derives the exact D3Q27 lattice speed of sound $c_s^2 = 72/216 = 1/3$ and lossless acoustic wave energy conservation.
 \section{Impedance Scattering, Maxwell Energy, and Hemodynamics (\texttt{Step185}--\texttt{Step186})}
 In \texttt{Step185}, we prove exact wave-energy conservation across arbitrary impedance steps $Z_1 \to Z_2$ ($Z_2(Z_2-Z_1)^2 + Z_1(2Z_2)^2 = Z_2(Z_1+Z_2)^2$) together with the discrete Maxwell--Poynting Riemann decomposition $(E+H)^2+(E-H)^2 = 2(E^2+H^2)$. Finally, \texttt{Step186} extends the integer framework to Moens--Korteweg arterial pulse waves ($2\rho R c^2 = E h$) and stoichiometric reaction-diffusion mass conservation.
-\section{Quantum Walks, Tellegen Networks, and MHD Alfv'en Waves (\texttt{Step187}--\texttt{Step190})}
-In \texttt{Step187}--\texttt{Step190}, we prove exact discrete Hadamard quantum-walk unitarity ($(\psi_L+\psi_R)^2+(\psi_L-\psi_R)^2 = 2(\psi_L^2+\psi_R^2)$), Tellegen's graph power conservation ($\sum_e (H_{\mathrm{dst}}-H_{\mathrm{src}})Q_e = 0$) across electrical and hydraulic networks, and magnetohydrodynamic Alfv'en Els\"asser energy conservation ($(u+b)^2+(u-b)^2 = 2(u^2+b^2)$).
+\section{Quantum Walks, Tellegen Networks, and MHD Alfv\'en Waves (\texttt{Step187}--\texttt{Step190})}
+In \texttt{Step187}--\texttt{Step190}, we prove exact discrete Hadamard quantum-walk unitarity ($(\psi_L+\psi_R)^2+(\psi_L-\psi_R)^2 = 2(\psi_L^2+\psi_R^2)$), Tellegen's graph power conservation ($\sum_e (H_{\mathrm{dst}}-H_{\mathrm{src}})Q_e = 0$) across electrical and hydraulic networks, and magnetohydrodynamic Alfv\'en Els\"asser energy conservation ($(u+b)^2+(u-b)^2 = 2(u^2+b^2)$).
 \section{Geophysical Fluid Dynamics, Carnot Bounds, and Bicentennial Synthesis (\texttt{Step191}--\texttt{Step200})}
 In \texttt{Step191}--\texttt{Step200}, we complete the 200-step formalization with exact proofs of hydrostatic buoyancy, Coriolis zero-work orthogonality ($u_x f u_y - u_y f u_x = 0$), geostrophic and Ekman orthogonality, Green's tsunami shoaling ($A^4 h = \mathrm{const}$), the Carnot work bound ($W T_h \le Q_h(T_h-T_c)$), Kepler's third law, Bernoulli--Venturi pressure drop, Archimedes buoyancy, and Froude/Reynolds similarity scaling.
+\begin{table}
+\centering
+\caption{Deterministic chaos prediction horizon (Lyapunov time, $\|\Delta\mathbf{x}\|_2 > 1.0$) against a 150-digit \texttt{Decimal} ground truth ($\Delta t = q/16$).}
+\begin{tabular}{llrr}
+\toprule
+\textbf{Arithmetic Format} & \textbf{Precision / Scale} & \textbf{Horizon} & \textbf{Gain vs.\ \texttt{float64}} \\
+\midrule
+IEEE-754 \texttt{float32} & 24-bit significand ($\sim 7$ digits) & $21.31\,\mathrm{s}$ & $-48.5\%$ \\
+IEEE-754 \texttt{float64} & 53-bit significand ($\sim 16$ digits) & $41.38\,\mathrm{s}$ & Baseline \\
+UNIQUANT 128-Bit & Fixed-point $\mathrm{SCALE} = 10^{18}$ & $44.68\,\mathrm{s}$ & $+8.0\%$ \\
+UNIQUANT 256-Bit / Int & Fixed-point $\mathrm{SCALE} = 10^{30}$ & $\mathbf{77.93\,\mathrm{s}}$ & $\mathbf{+88.3\%}$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=\textwidth]{fig_uniquant_benchmarks.pdf}
@@ -65,7 +80,7 @@ In \texttt{Step191}--\texttt{Step200}, we complete the 200-step formalization wi
 \caption{Global ocean validation across (A) 37 Pacific NOAA DART tsunami buoys (Tohoku 2011 and Illapel 2015, $7.6\,\mathrm{min}$ RMS), (B) 12h global volume drift vs.\ floating-point solvers ($0$ vs.\ $82{,}821\,\mathrm{m}^3$), and (C) 50/50 potential--kinetic virial equipartition.}
 \end{figure}
 \section{Coastal Storm Surge and Estuarine Stratification (\texttt{Step201}--\texttt{Step204})}
-Finally, \texttt{Step201}--\texttt{Step204} formalize North Sea and Elbe storm-surge wind setup ($\rho g h \,\Delta H = k_w \tau_w L$), total surge-barrier reflection ($q_{\mathrm{inc}}+q_{\mathrm{ref}}=0$), stable salt-wedge stratification, and Ch'ezy bed-shear stability.
+Finally, \texttt{Step201}--\texttt{Step204} formalize North Sea and Elbe storm-surge wind setup ($\rho g h \,\Delta H = k_w \tau_w L$), total surge-barrier reflection ($q_{\mathrm{inc}}+q_{\mathrm{ref}}=0$), stable salt-wedge stratification, and Ch\'ezy bed-shear stability.
 
 
 
@@ -78,6 +93,14 @@ In \texttt{Step241}--\texttt{Step300}, we formalize post-quantum LWE decryption 
 
 \section{Hardware Validation: Bit-Exact 128-Bit CUDA Execution on NVIDIA RTX~5070}
 We validate our Lean~4 contracts on an NVIDIA GeForce RTX~5070 ($12\,\mathrm{GB}$ GDDR7, Zenodo DOI \texttt{10.5281/zenodo.24663087}) across two systems: (1) the purely linear laminar 3D D3Q27 solver ($\text{denominator}=1512$, $\nu=1/6$, Markov transition simplex preserving cell density $N$ with $0\,\mathrm{LSB}$ drift), and (2) the chaotic Lorenz ODE ($\dot{x}=\sigma(y-x)$, $\dot{y}=x(\rho-z)-y$, $\dot{z}=xy-\beta z$, $\Delta t = q/8$).
+
+\subsection{Algorithmic Methodology: Telescopic Remainder Ledger and Fixed-Point Scaling}
+Three architectural mechanisms enable bit-exact execution without floating-point drift:
+\begin{itemize}
+    \item \textbf{Telescopic Sub-Quantum Remainder Conservation (\texttt{Step42}, \texttt{Step162}):} In the 3D D3Q27 kernel, integer division by $1512$ across the $26$ moving directions produces truncation remainders. Routing the exact residual $\rho - \sum_{q=1}^{26} f_q^{\mathrm{new}}$ into the rest population ($q=0$) enforces strict telescopic conservation ($0\,\mathrm{LSB}$ cumulative mass drift over $100{,}000$ steps).
+    \item \textbf{Warp-Synchronous Fixed-Point ODE Integration (\texttt{Step21}, \texttt{Step37}):} Rather than adaptive step-size controllers that cause GPU warp divergence and non-associative rounding, RK4 stages are evaluated on a fixed rational grid ($\Delta t = q/8$ or $q/16$) using 128-bit integer products scaled by $10^{18}$ (or $10^{30}$ in 256-bit/unbounded arithmetic).
+    \item \textbf{Short-Horizon Speedup and Long-Horizon Ergodicity:} On single-trajectory benchmarks ($t \approx 14.8\,\mathrm{s}$), C++128 achieves a \textbf{$145\times$ speedup} over SciPy \texttt{RK45} ($0.09\,\mathrm{ms}$ vs.\ $13.10\,\mathrm{ms}$) with $5.9\times$ lower error ($\mathrm{RMSE} = 3.86\times 10^{-3}$ vs.\ $2.28\times 10^{-2}$). Over $10^8$ steps ($t = 926{,}383\,\mathrm{s}$), C++128 preserves the ergodic attractor mean ($\langle z \rangle = 23.5498$, literature $23.55$), whereas \texttt{RK45} drifts by $7.3\%$ ($\langle z \rangle = 25.2596$).
+\end{itemize}
 
 \begin{table}[h]
 \centering
