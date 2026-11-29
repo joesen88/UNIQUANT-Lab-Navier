@@ -415,3 +415,6 @@ lake exe uniquant-cli 529
 
 ### 54. Pure Number Theory & Algebraic Gems: Brahmagupta–Fibonacci, Euler Four-Square, Sophie Germain & Nicomachus (`Steps 306–310`)
 * **Steps 306–310 – Classical Number Theory Identities:** Proves the Brahmagupta–Fibonacci two-square identity, Euler quaternion four-square norm multiplicativity, Sophie Germain quartic factorization ($a^4+4b^4$), and Nicomachus cubic–triangular induction step (`Step310`, `0 sorry`).
+
+### 54–55. Number Theory Gems, Pell D=61, Fibonacci–Cassini & 3D Lagrange (`Steps 306–315`)
+* **Steps 306–315 – Diophantine & Determinant Mastery:** Proves Brahmagupta–Fibonacci two-square multiplication, Euler quaternion four-square norm, Sophie Germain quartic factorization, Nicomachus cubic–triangular step, Pell composition, the $D=61$ giant fundamental certificate ($1766319049^2 - 61\cdot 226153980^2 = 1$), Fibonacci–Cassini determinant alternation, and the 3D Lagrange cross-product norm identity (`Step315`, `0 sorry`).
