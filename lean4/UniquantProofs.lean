@@ -220,25 +220,19 @@ public import UniquantProofs.Step227_DiscreteSimplicialCoboundaryZero
 public import UniquantProofs.Step228_HodgeLaplacianHarmonicForms
 public import UniquantProofs.Step229_BettiNumbersAndPoincareDuality
 public import UniquantProofs.Step230_HodgePoincareGrandSynthesis
-<<<<<<< HEAD
-=======
-public import UniquantProofs.Step239_DiscreteChernSimonsTopologicalInvariant
-public import UniquantProofs.Step236_SolitonDispersionSteepeningBalance
-public import UniquantProofs.Step237_BekensteinHawkingAreaEntropyBound
-public import UniquantProofs.Step238_LandauerInformationErasureBound
-public import UniquantProofs.Step240_UnifiedPhysicsAndTopologyGrandFinale
->>>>>>> dev
 public import UniquantProofs.Step231_KadanoffWilsonBlockSpinRenormalization
 public import UniquantProofs.Step232_ToricCodePlaquetteVertexStabilizers
 public import UniquantProofs.Step233_DiscreteNoetherSymmetryAndConservation
 public import UniquantProofs.Step234_RelativisticLorentzLatticeInvariance
 public import UniquantProofs.Step235_RenormalizationAndQuantumTopologySynthesis
-<<<<<<< HEAD
 public import UniquantProofs.Step235_RenormalizationAndQuantumTopologySynthesis
 public import UniquantProofs.Step236_SolitonDispersionSteepeningBalance
 public import UniquantProofs.Step237_BekensteinHawkingAreaEntropyBound
 public import UniquantProofs.Step238_LandauerInformationErasureBound
 public import UniquantProofs.Step239_DiscreteChernSimonsTopologicalInvariant
 public import UniquantProofs.Step240_UnifiedPhysicsAndTopologyGrandFinale
-=======
->>>>>>> dev
+public import UniquantProofs.Step246_BellChshQuantumCorrelationBound
+public import UniquantProofs.Step247_FinancialClearingZeroDriftInvariance
+public import UniquantProofs.Step248_HamiltonVariationalLeastAction
+public import UniquantProofs.Step249_InformationGeometryFisherRaoBound
+public import UniquantProofs.Step250_QuarterMillenniumGrandCapstone

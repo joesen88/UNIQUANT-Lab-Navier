@@ -2,7 +2,7 @@
 
 * **Formalization Software DOI:** `10.5281/zenodo.24629562`
 * **Based on Research DOI (Uniquant23):** `10.5281/zenodo.24570873`
-* **Status:** `237 / 237 Active Modules Kernel-Verified (Steps 01--240) (Build completed successfully, 0 sorry)`
+* **Status:** `247 / 247 Active Modules Kernel-Verified (Steps 01--250) (Build completed successfully, 0 sorry)`
 * **Author:** J. C. Anders (2026)
 * **Formal Verification Repository:** [`https://github.com/joesen88/UNIQUANT-Formal`](https://github.com/joesen88/UNIQUANT-Formal)
 * **Primary Research & Papers Repository:** [`https://github.com/joesen88/Uniquant23`](https://github.com/joesen88/Uniquant23) (*"How to answer Plato's question: what uniform and orderly motions must be assumed in order to account for the apparent motions of the planets"*)
@@ -72,7 +72,7 @@ Unlike conventional scientific codebases that rely solely on floating-point appr
 
 ## Core Philosophy: Integer-First & Exact Scientific Computing
 
-A unifying theme across all 237 active modules in **UNIQUANT-Formal** is **exact discrete representation**: instead of approximating continuous physics, calendars, or statistical corpora with lossy floating-point numbers, the underlying algorithms operate on **exact rationals, fixed-point integers, and multi-limb bit representations**.
+A unifying theme across all 247 active modules in **UNIQUANT-Formal** is **exact discrete representation**: instead of approximating continuous physics, calendars, or statistical corpora with lossy floating-point numbers, the underlying algorithms operate on **exact rationals, fixed-point integers, and multi-limb bit representations**.
 
 This design yields three decisive advantages:
 * **Hardware Independence:** Integer and rational transitions produce bit-identical trajectories across Python prototypes, C++ CPUs, and CUDA GPUs.
@@ -103,7 +103,7 @@ Every theorem in `UNIQUANT-Formal` corresponds directly to concrete equations an
 git clone https://github.com/joesen88/UNIQUANT-Formal.git
 cd UNIQUANT-Formal/lean4
 
-# 2. Build and verify all 237 active proof modules with the Lean 4 kernel
+# 2. Build and verify all 247 active proof modules with the Lean 4 kernel
 lake build
 
 # 3. Run the verified executable engine
@@ -373,10 +373,9 @@ lake exe uniquant-cli 529
 * **Steps 226–230 – Discrete Hodge Theory, Betti Numbers & Euler–Poincaré Complexes:** Proves edge/face subdivision invariance of $V-E+F$, simplicial coboundary nilpotency ($d^2=0$), harmonic form equivalence ($du=0 \land \delta u=0$), and 3D Poincaré duality (`Step230`, `0 sorry`).
 
 ### 40. Renormalization, Quantum Topology, Solitons, Black-Hole Entropy & Landauer Bound (`Steps 231–240`)
-<<<<<<< HEAD
 * **Steps 231–235 – Kadanoff–Wilson Renormalization, Toric Code, Noether & Lorentz Invariance:** Proves $2\times 2$ block-spin conservation, Kitaev Toric-Code stabilizer commutativity, discrete Noether shift-momentum conservation, and exact lattice Lorentz boost invariance (`Step235`, `0 sorry`).
 * **Steps 236–240 – KdV Solitons, Bekenstein–Hawking Area Theorem, Landauer Principle & Chern–Simons:** Proves solitary-wave wavenumber scaling ($cA = 4k^2$), black-hole horizon area monotonicity ($(m_1+m_2)^2 \ge m_1^2+m_2^2$), positive Landauer bit-erasure heat, and topological linking invariance (`Step240`, `0 sorry`).
-=======
-* **Steps 231–235 – Kadanoff–Wilson Renormalization, Toric Code, Noether & Lorentz Invariance:** Proves block-spin conservation, stabilizer commutativity, Noether shift conservation, and Lorentz boost invariance (`Step235`).
-* **Steps 236–240 – KdV Solitons, Bekenstein–Hawking Area Theorem, Landauer Principle & Chern–Simons:** Proves soliton wavenumber scaling, horizon area monotonicity, Landauer heat positivity, and topological linking invariance (`Step240`).
->>>>>>> dev
+
+### 41–42. Lattice Crypto, Control, AI Guards, Bell-CHSH, Least Action & Quarter-Millennium Capstone (`Steps 241–250`)
+* **Steps 241–245 – Post-Quantum LWE Crypto, Lyapunov Control, SIR & PINN Projection Guards:** Proves exact LWE decryption noise margins, discrete Control-Lyapunov energy decay, SIR compartment conservation, and mass-preserving projection layers for Physics-Informed Neural Networks (`Step245`, `0 sorry`).
+* **Steps 246–250 – Bell-CHSH Bound, Zero-Drift Clearing, Hamilton Least Action & 250-Step Capstone:** Proves the exact classical Bell-CHSH bound ($S^2=4$), zero-drift multi-party clearing conservation, discrete Hamilton least-action geodesics, Cramér–Rao variance bounds, and the 250-step Quarter-Millennium Grand Capstone (`Step250`, `0 sorry`).
