@@ -398,3 +398,7 @@ lake exe uniquant-cli 529
 ### 46–48. Wormholes, Quantum Information & UNIQUANT Singularity Resolutions (`Steps 266–280`)
 * **Steps 266–275 – Einstein–Rosen Bridge, EPR, Planck, No-Cloning, Heisenberg & Teleportation:** Proves wormhole throat bounds, EPR singlet anti-correlation, Planck quantum energy steps, de Broglie duality, no-cloning cross-term obstruction, Heisenberg uncertainty positivity, and 3-qubit majority error correction (`Step275`, `0 sorry`).
 * **Steps 276–280 – UNIQUANT Discrete Resolutions of Hard Singularities:** Proves bounded 3D vortex enstrophy contraction ($6/7$), Wilson area-law string tension ($(\beta/D)^{RT}$), discrete Regge simplicial Bianchi conservation, and finite-state quantum Poincaré recurrence (`Step280`, `0 sorry`).
+
+### 46–48. Wormholes, Quantum Information & UNIQUANT Singularity Resolutions (`Steps 266–280`)
+* **Steps 266–275 – Einstein–Rosen Bridge, EPR, Planck, No-Cloning, Heisenberg & Teleportation:** Proves wormhole throat bounds, EPR singlet anti-correlation, Planck quantum energy steps, de Broglie duality, no-cloning cross-term obstruction, Heisenberg uncertainty positivity, and 3-qubit majority error correction (`Step275`, `0 sorry`).
+* **Steps 276–280 – UNIQUANT Discrete Resolutions of Hard Singularities:** Proves bounded 3D vortex enstrophy contraction ($6/7$), Wilson area-law string tension ($(\beta/D)^{RT}$), discrete Regge simplicial Bianchi conservation, and finite-state quantum Poincaré recurrence (`Step280`, `0 sorry`).
