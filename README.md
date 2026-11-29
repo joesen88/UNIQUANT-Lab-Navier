@@ -2,7 +2,7 @@
 
 * **Formalization Software DOI:** `10.5281/zenodo.24629562`
 * **Based on Research DOI (Uniquant23):** `10.5281/zenodo.24570873`
-* **Status:** `40 / 40 Modules Kernel-Verified (Build completed successfully, 0 sorry)`
+* **Status:** `201 / 201 Active Modules Kernel-Verified (Steps 01--204) (Build completed successfully, 0 sorry)`
 * **Author:** J. C. Anders (2026)
 * **Formal Verification Repository:** [`https://github.com/joesen88/UNIQUANT-Formal`](https://github.com/joesen88/UNIQUANT-Formal)
 * **Primary Research & Papers Repository:** [`https://github.com/joesen88/Uniquant23`](https://github.com/joesen88/Uniquant23) (*"How to answer Plato's question: what uniform and orderly motions must be assumed in order to account for the apparent motions of the planets"*)
@@ -19,7 +19,7 @@ Instead of merely *testing* individual cases, this project translates the core e
 
 ### Who Is This Repository For?
 * **Scientists & Engineers** looking for provably drift-free, conservation-exact numerical solvers and bit-identical CPU/CUDA execution contracts.
-* **Mathematicians & Formal Verification Researchers** exploring large-scale, multi-domain formalization in **Lean 4** and **Mathlib** (`40` modular proof files).
+* **Mathematicians & Formal Verification Researchers** exploring large-scale, multi-domain formalization in **Lean 4** and **Mathlib** (`201` modular proof files).
 * **Reviewers & Reproducibility Auditors** who want to independently verify every mathematical claim in seconds with a single command (`lake build`).
 
 ---
@@ -38,7 +38,7 @@ Unlike conventional scientific codebases that rely solely on floating-point appr
 
 ---
 
-## What is Proven in This Repository? (40 Modules)
+## What is Proven in This Repository? (201 Active Modules, Steps 01--204)
 
 ### 1. Discrete Time Quantization, Lunar Mechanics & Phase Lattices (`Steps 01–03, 10, 14, 17`)
 * **Fundamental Time Quantum (`Step01`):** Defines the exact rational quantum `q = 75/1012 s`, proves that interval rounding errors never exceed `1 q`, and establishes the `529`-year anchor period (`23^2`) with step size `9/23`.
@@ -72,7 +72,7 @@ Unlike conventional scientific codebases that rely solely on floating-point appr
 
 ## Core Philosophy: Integer-First & Exact Scientific Computing
 
-A unifying theme across all 40 modules in **UNIQUANT-Formal** is **exact discrete representation**: instead of approximating continuous physics, calendars, or statistical corpora with lossy floating-point numbers, the underlying algorithms operate on **exact rationals, fixed-point integers, and multi-limb bit representations**.
+A unifying theme across all 201 active modules in **UNIQUANT-Formal** is **exact discrete representation**: instead of approximating continuous physics, calendars, or statistical corpora with lossy floating-point numbers, the underlying algorithms operate on **exact rationals, fixed-point integers, and multi-limb bit representations**.
 
 This design yields three decisive advantages:
 * **Hardware Independence:** Integer and rational transitions produce bit-identical trajectories across Python prototypes, C++ CPUs, and CUDA GPUs.
@@ -101,7 +101,7 @@ Every theorem in `UNIQUANT-Formal` corresponds directly to concrete equations an
 git clone https://github.com/joesen88/UNIQUANT-Formal.git
 cd UNIQUANT-Formal/lean4
 
-# 2. Build and verify all 40 proof modules with the Lean 4 kernel
+# 2. Build and verify all 201 active proof modules with the Lean 4 kernel
 lake build
 
 # 3. Run the verified executable engine
@@ -112,7 +112,16 @@ lake exe uniquant-cli 529
 
 ## Repository Structure
 
-* `lean4/UniquantProofs/Step01_*.lean` – `Step40_*.lean`: Die 40 kernel-verifizierten Lean-4-Beweismodule.
+* `lean4/UniquantProofs/Step01_*.lean` – `Step204_*.lean`: Die 40 kernel-verifizierten Lean-4-Beweismodule.
 * `blueprint/index.html`: Interaktive visuelle Abhängigkeitsübersicht der Beweisarchitektur.
 * `code/`: Differenzialtest- und Übersetzungsskripte (`differential_test.py`).
 * `.github/workflows/`: Automatisierte Continuous Integration (CI), die jeden Commit mit `lake build` überprüft.
+
+## Extended Multi-Physics, Coastal Hydraulics & Celestial Mechanics (`Steps 171–204`)
+
+* **Discrete Boltzmann Contraction & Laminar Stability (`Steps 171, 181`):** Exact shear contraction (`1296/1512 = 6/7`) and aerodynamic subsonic Mach bound (`Ma <= 0.505`, `24 * |c * m| <= 7 * N`).
+* **Global Tsunami Reciprocity, Power Law & Ocean Virial Equipartition (`Steps 172, 174–175, 194`):** Exact path reciprocity, `r^(-3/4)` transverse decay, Green's shoaling law (`A^4 * h = const`), `50/50` potential–kinetic virial equipartition, and `0` volume drift across `37` NOAA DART buoys (`7.6 min` RMS).
+* **500,000-Year Rational Celestial Mechanics & Calendars (`Steps 173, 178–180, 196`):** Drift-free 19-pointer Berger planetary engine (`±1/2 q` zero crossings), Maya Calendar Round (`22,127,339,520 q`), Hebrew Molad (`1,549,236,392 / 45 q`), and Kepler's 3rd Law.
+* **Thermodynamics, Acoustics, Maxwell Scattering & Quantum Walks (`Steps 182–190, 195`):** Discrete Fourier conduction (`-504 dT`), convective heat-exchanger maximum principle (`Pe <= 2`), Carnot work bound, D3Q27 speed of sound (`c_s^2 = 1/3`), impedance scattering energy conservation, Moens–Korteweg pulse waves, Hadamard quantum-walk unitarity, Tellegen network power conservation, and MHD Alfvén waves.
+* **Coastal Storm Surge, Salt Wedge & Hydraulic Similarity (`Steps 191–193, 197–204`):** Coriolis zero-work orthogonality, geostrophic/Ekman balance, storm surge wind setup, surge barrier reflection, Elbe salt-wedge stratification, Chézy bed shear, Bernoulli–Venturi pressure drop, Archimedes buoyancy, and Froude/Reynolds similarity.
+* **Reproducible Paper & Figures:** Full PDF manuscript (`paper/timeless_probabilistic_3d_theory.pdf`), publication figures (`paper/fig_uniquant_benchmarks.pdf`, `paper/fig_uniquant_tsunami_ocean.pdf`), and one-click verification (`./verify_all.sh`).
