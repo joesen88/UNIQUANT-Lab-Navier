@@ -1,6 +1,5 @@
 
-### 61. Combinatorics, Binomial Cube, Gauss Sum & Live 1512 Benchmark (`Steps 341–345`)
-* **Steps 341–345 & `code/benchmark_1512.py`:** Proves Pascal square differences, binomial cube expansion $(a+b)^3$, Gauss triangular sum induction, and Bézout consecutive coprimality (`Step345`, `0 sorry`, `342 / 342` active modules), accompanied by the 100,000-step live zero-drift benchmark script `code/benchmark_1512.py`.
-
-### 61. Combinatorics, Binomial Cube, Gauss Sum & Live 1512 Benchmark (`Steps 341–345`)
-* **Steps 341–345 & `code/benchmark_1512.py`:** Proves Pascal square differences, binomial cube expansion $(a+b)^3$, Gauss triangular sum induction, and Bézout consecutive coprimality (`Step345`, `0 sorry`, `342 / 342` active modules), accompanied by the 100,000-step live zero-drift benchmark script `code/benchmark_1512.py`.
+### 61–62. Combinatorics, Golden Ratio, Cramer, Chebyshev & Pick (`Steps 341–350`)
+* **Steps 341–350 & `code/benchmark_1512.py`:** Proves Pascal square differences, binomial cube expansion $(a+b)^3$, Gauss triangular sum induction, Bézout consecutive coprimality, Fibonacci golden-ratio norm alternation, $2\times 2$ Cramer exactness, Chebyshev $T_4(x)$, and Pick lattice polygon area additivity (`Step350`, `0 sorry`, `347 / 347` active modules), plus the 100,000-step live benchmark `code/benchmark_1512.py`.
+### 61–62. Combinatorics, Golden Ratio, Cramer, Chebyshev & Pick (`Steps 341–350`)
+* **Steps 341–350 & `code/benchmark_1512.py`:** Proves Pascal square differences, binomial cube expansion $(a+b)^3$, Gauss triangular sum induction, Bézout consecutive coprimality, Fibonacci golden-ratio norm alternation, $2\times 2$ Cramer exactness, Chebyshev $T_4(x)$, and Pick lattice polygon area additivity (`Step350`, `0 sorry`, `347 / 347` active modules), plus the 100,000-step live benchmark `code/benchmark_1512.py`.
