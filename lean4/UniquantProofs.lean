@@ -64,3 +64,4 @@ import UniquantProofs.Step66_NavierStokesInvariantBasin
 import UniquantProofs.Step67_RiemannLiPositivity
 import UniquantProofs.Step68_YangMillsRenormalizationFlow
 import UniquantProofs.Step69_PvsNP_NaturalProofsAndCircuits
+import UniquantProofs.Step70_HodgeAndBSD_Syntheses
