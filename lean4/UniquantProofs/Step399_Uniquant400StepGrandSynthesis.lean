@@ -1,0 +1,5 @@
+module
+public import UniquantProofs.Step398_EulerQuarticSumOfFourSquaresIdentity
+namespace UniquantProofs.Step399
+public theorem uniquant_400_deep_pillars {ux uy uz cx cy cz lx ly lz nu diss x1 y1 x2 y2 A B a b c d q1 q2 q3 q4 : Int} (hc : ux * cx + uy * cy + uz * cz = 0) (hv : ux * lx + uy * ly + uz * lz = -diss) (hnu : 0 < nu) (hd : 0 <= diss) (he1 : y1 ^ 2 = x1 ^ 3 + A * x1 + B) (he2 : y2 ^ 2 = x2 ^ 3 + A * x2 + B) : 2 * (ux * (nu * lx - cx) + uy * (nu * ly - cy) + uz * (nu * lz - cz)) <= 0 /\ (let dx := x2 - x1; let dy := y2 - y1; let x3n := dy ^ 2 - (x1 + x2) * dx ^ 2; let y3n := dy * (x1 * dx ^ 2 - x3n) - y1 * dx ^ 3; y3n ^ 2 = x3n ^ 3 + A * x3n * dx ^ 4 + B * dx ^ 6) /\ (a * q1 - b * q2 - c * q3 - d * q4) ^ 2 + (a * q2 + b * q1 + c * q4 - d * q3) ^ 2 + (a * q3 - b * q4 + c * q1 + d * q2) ^ 2 + (a * q4 + b * q3 - c * q2 + d * q1) ^ 2 = (a ^ 2 + b ^ 2 + c ^ 2 + d ^ 2) * (q1 ^ 2 + q2 ^ 2 + q3 ^ 2 + q4 ^ 2) := ⟨UniquantProofs.Step381.ns_3d_viscous_energy_dissipation hc hv hnu hd, UniquantProofs.Step384.elliptic_curve_chord_point_on_curve he1 he2, UniquantProofs.Step398.so4_quaternion_rotation_norm a b c d q1 q2 q3 q4⟩
+end UniquantProofs.Step399
