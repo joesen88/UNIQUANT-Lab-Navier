@@ -1,6 +1,10 @@
-import Mathlib.Data.Nat.Digits.Defs
-import Mathlib.Algebra.Order.Floor.Defs
-import Mathlib.Tactic
+module
+
+public import Mathlib.Data.Nat.Digits.Defs
+public import Mathlib.Algebra.Order.Floor.Defs
+public import Mathlib.Tactic
+
+@[expose] public section
 
 set_option linter.style.header false
 namespace Uniquant.Base23Arithmetic

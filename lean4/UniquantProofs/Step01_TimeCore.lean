@@ -1,7 +1,11 @@
-import Mathlib.Data.Real.Basic
-import Mathlib.Data.Int.ModEq
-import Mathlib.Algebra.Order.Floor.Defs
-import Mathlib.Tactic
+module
+
+public import Mathlib.Basic.Real.Basic
+public import Mathlib.Data.Int.ModEq
+public import Mathlib.Algebra.Order.Floor.Defs
+public import Mathlib.Tactic
+
+@[expose] public section
 
 namespace Uniquant.TimeCore
 

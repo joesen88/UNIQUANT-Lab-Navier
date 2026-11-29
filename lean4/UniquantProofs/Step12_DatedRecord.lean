@@ -1,5 +1,9 @@
-import Mathlib.Data.List.Pairwise
-import Mathlib.Tactic
+module
+
+public import Mathlib.Data.List.Pairwise
+public import Mathlib.Tactic
+
+@[expose] public section
 
 set_option linter.style.header false
 namespace Uniquant.DatedRecord

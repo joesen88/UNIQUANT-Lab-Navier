@@ -1,6 +1,10 @@
-import UniquantProofs.Step01_TimeCore
-import UniquantProofs.Step02_LunarAxis
-import Mathlib.Tactic
+module
+
+public import UniquantProofs.Step01_TimeCore
+public import UniquantProofs.Step02_LunarAxis
+public import Mathlib.Tactic
+
+@[expose] public section
 
 set_option linter.style.header false
 namespace Uniquant.VerifiedExecutable

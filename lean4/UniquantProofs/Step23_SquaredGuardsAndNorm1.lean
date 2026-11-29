@@ -1,5 +1,9 @@
-import Mathlib.Data.Real.Sqrt
-import Mathlib.Tactic
+module
+
+public import Mathlib.Analysis.Real.Sqrt
+public import Mathlib.Tactic
+
+@[expose] public section
 
 set_option linter.style.header false
 namespace Uniquant.SquaredGuardsAndNorm1

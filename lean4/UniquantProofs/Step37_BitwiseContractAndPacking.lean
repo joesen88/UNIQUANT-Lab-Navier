@@ -1,4 +1,8 @@
-import Mathlib.Tactic
+module
+
+public import Mathlib.Tactic
+
+@[expose] public section
 
 set_option linter.style.header false
 namespace Uniquant.BitwiseContractAndPacking
@@ -11,7 +15,7 @@ theorem v5_contract_shift_identities :
     E_L - E_TOL = 8 := by
   decide
 
-theorem align16_bounds (x : ℤ) (hx : 0 ≤ x) :
+theorem align16_bounds (x : ℤ) (_hx : 0 ≤ x) :
     let aligned := ((x + 15) / 16) * 16
     x ≤ aligned ∧ aligned ≤ x + 15 := by
   dsimp only

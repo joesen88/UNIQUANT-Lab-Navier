@@ -1,4 +1,8 @@
-import Mathlib.Tactic
+module
+
+public import Mathlib.Tactic
+
+@[expose] public section
 
 set_option linter.style.header false
 namespace Uniquant.V5KernelAndCalibration
@@ -16,8 +20,8 @@ theorem v5_margin_strictly_below_one :
 Ist `poly(k) = a * k² + bp * k` mit `a ≥ 0` und `bp > 0` streng monoton für `k ≥ 0`,
 dann gibt es zu jedem Zielvolumen `c` höchstens ein `k ≥ 0` mit
 `poly(k) ≤ c < poly(k + 1)` — völlig unabhängig von der Newton-Startschätzung. -/
-theorem canonical_bracket_unique (a bp : ℤ) (ha : 0 ≤ a) (hbp : 0 < bp)
-    (k₁ k₂ c : ℤ) (hk₁ : 0 ≤ k₁) (hk₂ : 0 ≤ k₂)
+theorem canonical_bracket_unique (a bp : ℤ) (_ha : 0 ≤ a) (_hbp : 0 < bp)
+    (k₁ k₂ c : ℤ) (_hk₁ : 0 ≤ k₁) (_hk₂ : 0 ≤ k₂)
     (h1_lo : a * k₁ ^ 2 + bp * k₁ ≤ c) (h1_hi : c < a * (k₁ + 1) ^ 2 + bp * (k₁ + 1))
     (h2_lo : a * k₂ ^ 2 + bp * k₂ ≤ c) (h2_hi : c < a * (k₂ + 1) ^ 2 + bp * (k₂ + 1)) :
     k₁ = k₂ := by
