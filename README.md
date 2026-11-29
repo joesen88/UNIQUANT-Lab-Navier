@@ -386,3 +386,7 @@ lake exe uniquant-cli 529
 
 ### 45. Gravitational Waves, Bose–Einstein Condensates, Lasers & Friedmann Cosmology (`Steps 261–265`)
 * **Steps 261–265 – Einstein Quantum & Cosmological Extensions:** Proves quadrupole gravitational-wave luminosity scaling ($P \propto \dddot{Q}^2$), macroscopic Bose–Einstein condensation below $T_c$, Einstein A/B stimulated-emission population inversion, and positive flat Friedmann cosmic expansion (`Step265`, `0 sorry`).
+
+### 45–46. Gravitational Waves, BEC, Lasers, Wormholes, EPR & Quantum Duality (`Steps 261–270`)
+* **Steps 261–265 – Gravitational Waves, BEC, Einstein Lasers & Friedmann Expansion:** Proves quadrupole luminosity scaling, macroscopic Bose–Einstein condensation, stimulated-emission population inversion, and flat Friedmann expansion (`Step265`, `0 sorry`).
+* **Steps 266–270 – Einstein–Rosen Bridge, EPR Entanglement, Planck Quanta & de Broglie Duality:** Proves Einstein–Rosen throat regularity ($r \ge r_s$), EPR singlet anti-correlation ($s_A + s_B = 0$), discrete Planck oscillator energy steps, and de Broglie momentum–wavelength duality (`Step270`, `0 sorry`).
