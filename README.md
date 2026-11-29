@@ -3,7 +3,7 @@
 * **Formalization Software DOI:** `10.5281/zenodo.24629562`
 * **Based on Research DOI (Uniquant23):** `10.5281/zenodo.24570873`
 * **Status:** `332 / 332 Active Modules Kernel-Verified (Steps 01--335) (Build completed successfully, 0 sorry)`
-* **Author:** J. C. Anders (2026)
+* **Author:** J. C. Anders (2026) (sorry i used gemini, claude and chatgpt so its shiiiit....sorry... :( ..)
 * **Formal Verification Repository:** [`https://github.com/joesen88/UNIQUANT-Formal`](https://github.com/joesen88/UNIQUANT-Formal)
 * **Primary Research & Papers Repository:** [`https://github.com/joesen88/Uniquant23`](https://github.com/joesen88/Uniquant23) (*"How to answer Plato's question: what uniform and orderly motions must be assumed in order to account for the apparent motions of the planets"*)
 
