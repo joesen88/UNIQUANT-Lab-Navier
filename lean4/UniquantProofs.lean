@@ -53,3 +53,4 @@ import UniquantProofs.Step55_KeplerAndCoherence
 import UniquantProofs.Step56_CahnHilliardAndCapacity
 import UniquantProofs.Step57_InverseProblemsAndPoissonClock
 import UniquantProofs.Step58_MultipoleAndLorentzBounds
+import UniquantProofs.Step59_WetterichAndFokkerPlanck
