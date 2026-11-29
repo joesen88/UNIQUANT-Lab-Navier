@@ -57,7 +57,7 @@ public theorem navier_stokes_seven_pillar_master_theorem
       Z * (δ_align * C * Z ^ 2 - ν * lam₁) := by ring
   refine ⟨(le_div_iff₀ hν).mpr (by linarith), ?_, ?_, by linarith,
     (div_lt_iff₀ hrckn).mpr hckn, by linarith, mul_nonneg hΩ hT, ?_⟩
-  · field_simp [hq0, hq3]
+  · field_simp [hq0, _hq3]
     ring
   · exact le_trans ((div_le_iff₀ hr0).mp hluy) (mul_le_mul_of_nonneg_left hrR hM₀)
   · rw [hfac]
