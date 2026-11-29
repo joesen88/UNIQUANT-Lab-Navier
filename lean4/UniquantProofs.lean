@@ -48,3 +48,6 @@ import UniquantProofs.Step50_BirkhoffAndHouseholder
 import UniquantProofs.Step51_StereoAndRayAmbiguity
 import UniquantProofs.Step52_ThreeAnchorClosure
 import UniquantProofs.Step53_NavierStokesGalerkinBridge
+import UniquantProofs.Step54_CosmologyAndQuantumBounds
+import UniquantProofs.Step55_KeplerAndCoherence
+import UniquantProofs.Step56_CahnHilliardAndCapacity
