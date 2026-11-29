@@ -29,7 +29,7 @@ open Finset
 open UniquantProofs.Step147
 
 /-- `k`-fold probabilistic 3D force redirection `K^k(F)`. -/
-public def iterRedirect {ι : Type*} [Fintype ι]
+@[expose] public def iterRedirect {ι : Type*} [Fintype ι]
     (P : ι → ι → ℝ) (R : ι → ι → Fin 3 → Fin 3 → ℝ) :
     ℕ → (ι → Fin 3 → ℝ) → (ι → Fin 3 → ℝ)
   | 0, F => F
@@ -48,7 +48,7 @@ public theorem probRedirect_linear_comb {ι : Type*} [Fintype ι]
     refine Finset.sum_congr rfl fun c _ => by ring
 
 /-- Truncated Neumann series `S_N = ∑ k ∈ range (N + 1), (1 - α)^k * K^k(F_ext)`. -/
-public def neumannPartialSum {ι : Type*} [Fintype ι]
+@[expose] public def neumannPartialSum {ι : Type*} [Fintype ι]
     (P : ι → ι → ℝ) (R : ι → ι → Fin 3 → Fin 3 → ℝ)
     (α : ℝ) (N : ℕ) (F_ext : ι → Fin 3 → ℝ) (i : ι) (d : Fin 3) : ℝ :=
   ∑ k ∈ Finset.range (N + 1), (1 - α) ^ k * iterRedirect P R k F_ext i d
