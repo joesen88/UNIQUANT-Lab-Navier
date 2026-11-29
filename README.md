@@ -1,9 +1,9 @@
-# UNIQUANT-Formal: Machine-Verified Mathematics & Scientific Computing in Lean 4
+# UNIQUANT-Lab-Navier: Machine-Verified 3D Navier-Stokes, CUDA 128-Bit Solvers & Lean 4 Proofs
 
 * **Formalization Software DOI:** `10.5281/zenodo.24629562`
 * **Based on Research DOI (Uniquant23):** `10.5281/zenodo.24570873`
 * **Status:** `332 / 332 Active Modules Kernel-Verified (Steps 01--335) (Build completed successfully, 0 sorry)`
-* **Author:** J. C. Anders (2026) (sorry i used gemini, claude and chatgpt so its shiiiit....sorry... :( ..)
+* **Author:** J. C. Anders (2026)
 * **Formal Verification Repository:** [`https://github.com/joesen88/UNIQUANT-Formal`](https://github.com/joesen88/UNIQUANT-Formal)
 * **Primary Research & Papers Repository:** [`https://github.com/joesen88/Uniquant23`](https://github.com/joesen88/Uniquant23) (*"How to answer Plato's question: what uniform and orderly motions must be assumed in order to account for the apparent motions of the planets"*)
 
@@ -19,7 +19,7 @@ Instead of merely *testing* individual cases, this project translates the core e
 
 ### Who Is This Repository For?
 * **Scientists & Engineers** looking for provably drift-free, conservation-exact numerical solvers and bit-identical CPU/CUDA execution contracts.
-* **Mathematicians & Formal Verification Researchers** exploring large-scale, multi-domain formalization in **Lean 4** and **Mathlib** (`201` modular proof files).
+* **Mathematicians & Formal Verification Researchers** exploring large-scale, multi-domain formalization in **Lean 4** and **Mathlib** (`332` modular proof files).
 * **Reviewers & Reproducibility Auditors** who want to independently verify every mathematical claim in seconds with a single command (`lake build`).
 
 ---
@@ -71,7 +71,7 @@ Evaluated against a 150-digit arbitrary-precision `Decimal` ground truth ($\Delt
 - **UNIQUANT 128-Bit (`SCALE = 10^18`):** **`44.68 s`**
 - **UNIQUANT Unbounded / 256-Bit (`SCALE = 10^30`):** **`77.93 s`** (+88% longer deterministic predictability than `float64`)
 
-## What is Proven in This Repository? (201 Active Modules, Steps 01--204)
+## What is Proven in This Repository? (332 Active Modules, Steps 01--335)
 
 ### 1. Discrete Time Quantization, Lunar Mechanics & Phase Lattices (`Steps 01–03, 10, 14, 17`)
 * **Fundamental Time Quantum (`Step01`):** Defines the exact rational quantum `q = 75/1012 s`, proves that interval rounding errors never exceed `1 q`, and establishes the `529`-year anchor period (`23^2`) with step size `9/23`.
