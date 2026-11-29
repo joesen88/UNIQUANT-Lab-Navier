@@ -107,14 +107,6 @@ lake exe uniquant-cli 529
 * **Stylometry & Ancient Calendars (`Step20`):** Proves exact cancellation of the corpus mean in Burrows' Delta z-score differences, the 820-state consonant sequence space, the ancient Egyptian 365-day calendar, and synodic beat-period identities.
 * **Minimal Hitting Sets & Shannon Unicity (`Step31, Step36`):** Proves combinatorially that exactly 6 tests suffice to falsify all 9 alternative hypotheses, and verifies the common denominator `120` for Linear A fraction signs as well as monotonicity bounds for Shannon's unicity distance.
 
-## Extended Multi-Physics, Coastal Hydraulics & Celestial Mechanics (`Steps 171–204`)
-
-* **Discrete Boltzmann Contraction & Laminar Stability (`Steps 171, 181`):** Exact shear contraction (`1296/1512 = 6/7`) and exact conservation for all integers (`unbounded integer arithmetic (unsigned packets for u <= 7/24)`, `24 * |c * m| <= 7 * N`).
-* **Global Tsunami Reciprocity, Power Law & Ocean Virial Equipartition (`Steps 172, 174–175, 194`):** Exact path reciprocity, `r^(-3/4)` transverse decay, Green's shoaling law (`A^4 * h = const`), `50/50` potential–kinetic virial equipartition, and `0` volume drift across `37` NOAA DART buoys (`7.6 min` RMS).
-* **500,000-Year Rational Celestial Mechanics & Calendars (`Steps 173, 178–180, 196`):** Drift-free 19-pointer Berger planetary engine (`±1/2 q` zero crossings), Maya Calendar Round (`22,127,339,520 q`), Hebrew Molad (`1,549,236,392 / 45 q`), and Kepler's 3rd Law.
-* **Thermodynamics, Acoustics, Maxwell Scattering & Quantum Walks (`Steps 182–190, 195`):** Discrete Fourier conduction (`-504 dT`), convective heat-exchanger maximum principle (`Pe <= 2`), Carnot work bound, D3Q27 speed of sound (`c_s^2 = 1/3`), impedance scattering energy conservation, Moens–Korteweg pulse waves, Hadamard quantum-walk unitarity, Tellegen network power conservation, and MHD Alfvén waves.
-* **Coastal Storm Surge, Salt Wedge & Hydraulic Similarity (`Steps 191–193, 197–204`):** Coriolis zero-work orthogonality, geostrophic/Ekman balance, storm surge wind setup, surge barrier reflection, Elbe salt-wedge stratification, Chézy bed shear, Bernoulli–Venturi pressure drop, Archimedes buoyancy, and Froude/Reynolds similarity.
-* **Reproducible Paper & Figures:** Full PDF manuscript (`paper/timeless_probabilistic_3d_theory.pdf`), publication figures (`paper/fig_uniquant_benchmarks.pdf`, `paper/fig_uniquant_tsunami_ocean.pdf`), and one-click verification (`./verify_all.sh`).
 
 ### 5. Multi-Step Time Quantization & Remainder Ledgers (`Steps 41–45`)
 * **Step 41 – Exact Multi-Step Rational Accumulation:** Proves that summing $n$ discrete time steps on the fundamental quantum grid ($q = 75/1012\,\mathrm{s}$) yields an exact integer numerator without cumulative floating-point drift.
@@ -402,6 +394,15 @@ lake exe uniquant-cli 529
 * **Steps 341–400 & `code/benchmark_1512.py`:** Proves combinatorics and mathematical benchmarks (`Step400`, `0 sorry`, `397 / 397` active modules).
 
 ---
+## Extended Multi-Physics, Coastal Hydraulics & Celestial Mechanics (`Steps 171–204`)
+
+* **Discrete Boltzmann Contraction & Laminar Stability (`Steps 171, 181`):** Exact shear contraction (`1296/1512 = 6/7`) and exact conservation for all integers (`unbounded integer arithmetic (unsigned packets for u <= 7/24)`, `24 * |c * m| <= 7 * N`).
+* **Global Tsunami Reciprocity, Power Law & Ocean Virial Equipartition (`Steps 172, 174–175, 194`):** Exact path reciprocity, `r^(-3/4)` transverse decay, Green's shoaling law (`A^4 * h = const`), `50/50` potential–kinetic virial equipartition, and `0` volume drift across `37` NOAA DART buoys (`7.6 min` RMS).
+* **500,000-Year Rational Celestial Mechanics & Calendars (`Steps 173, 178–180, 196`):** Drift-free 19-pointer Berger planetary engine (`±1/2 q` zero crossings), Maya Calendar Round (`22,127,339,520 q`), Hebrew Molad (`1,549,236,392 / 45 q`), and Kepler's 3rd Law.
+* **Thermodynamics, Acoustics, Maxwell Scattering & Quantum Walks (`Steps 182–190, 195`):** Discrete Fourier conduction (`-504 dT`), convective heat-exchanger maximum principle (`Pe <= 2`), Carnot work bound, D3Q27 speed of sound (`c_s^2 = 1/3`), impedance scattering energy conservation, Moens–Korteweg pulse waves, Hadamard quantum-walk unitarity, Tellegen network power conservation, and MHD Alfvén waves.
+* **Coastal Storm Surge, Salt Wedge & Hydraulic Similarity (`Steps 191–193, 197–204`):** Coriolis zero-work orthogonality, geostrophic/Ekman balance, storm surge wind setup, surge barrier reflection, Elbe salt-wedge stratification, Chézy bed shear, Bernoulli–Venturi pressure drop, Archimedes buoyancy, and Froude/Reynolds similarity.
+* **Reproducible Paper & Figures:** Full PDF manuscript (`paper/timeless_probabilistic_3d_theory.pdf`), publication figures (`paper/fig_uniquant_benchmarks.pdf`, `paper/fig_uniquant_tsunami_ocean.pdf`), and one-click verification (`./verify_all.sh`).
+
 
 ## Core Philosophy: Integer-First & Exact Scientific Computing
 
