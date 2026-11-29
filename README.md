@@ -373,5 +373,10 @@ lake exe uniquant-cli 529
 * **Steps 226–230 – Discrete Hodge Theory, Betti Numbers & Euler–Poincaré Complexes:** Proves edge/face subdivision invariance of $V-E+F$, simplicial coboundary nilpotency ($d^2=0$), harmonic form equivalence ($du=0 \land \delta u=0$), and 3D Poincaré duality (`Step230`, `0 sorry`).
 
 ### 40. Renormalization, Quantum Topology, Solitons, Black-Hole Entropy & Landauer Bound (`Steps 231–240`)
+<<<<<<< HEAD
 * **Steps 231–235 – Kadanoff–Wilson Renormalization, Toric Code, Noether & Lorentz Invariance:** Proves $2\times 2$ block-spin conservation, Kitaev Toric-Code stabilizer commutativity, discrete Noether shift-momentum conservation, and exact lattice Lorentz boost invariance (`Step235`, `0 sorry`).
 * **Steps 236–240 – KdV Solitons, Bekenstein–Hawking Area Theorem, Landauer Principle & Chern–Simons:** Proves solitary-wave wavenumber scaling ($cA = 4k^2$), black-hole horizon area monotonicity ($(m_1+m_2)^2 \ge m_1^2+m_2^2$), positive Landauer bit-erasure heat, and topological linking invariance (`Step240`, `0 sorry`).
+=======
+* **Steps 231–235 – Kadanoff–Wilson Renormalization, Toric Code, Noether & Lorentz Invariance:** Proves block-spin conservation, stabilizer commutativity, Noether shift conservation, and Lorentz boost invariance (`Step235`).
+* **Steps 236–240 – KdV Solitons, Bekenstein–Hawking Area Theorem, Landauer Principle & Chern–Simons:** Proves soliton wavenumber scaling, horizon area monotonicity, Landauer heat positivity, and topological linking invariance (`Step240`).
+>>>>>>> dev
