@@ -324,7 +324,7 @@ lake exe uniquant-cli 529
 * **Step 179 – Hebrew Molad Exact Rational Lunation (`1,549,236,392 / 45 q`):** Proves exact rational lunation period arithmetic ($29\mathrm{d}\,12\mathrm{h}\,793\text{ chalakim}$) without cumulative calendar drift.
 * **Step 180 – Complete UNIQUANT Capstone (`Step180`):** Unifies the fluid contraction, tsunami reciprocity, Berger pointers, and historical calendar theorems (`Steps 171–179`, `0 sorry`) into one kernel-verified capstone.
 
-### 33. Subsonic Mach Bound, Heat Conduction, Acoustics & Maxwell Scattering (`Steps 181–185`)
+### 33. Unbounded Integer Transport, Heat Conduction, Acoustics & Maxwell Scattering (`Steps 181–185`)
 * **Step 181 – Unbounded Integer Conservation & Signed/Unsigned Packet Regime (`unbounded integer arithmetic (unsigned packets for u <= 7/24)`):** Proves the exact positivity inequality $24\,|c \cdot m| \le 7\,N$ (`0 <= aeroOpposite1512`), marking the sign transition between unsigned ($z_- \ge 0$) and signed ($z_- \in \mathbb{Z}$) packets while exact conservation holds for all integers.
 * **Step 182 – Discrete Fourier Heat Conduction Law (`-504 dT`):** Proves exact integer thermal energy conservation and the discrete Fourier conduction flux $\Delta q = -504\,(T_+ - T_-)$ on the `1512` grid.
 * **Step 183 – Convective Heat Exchanger & Péclet Maximum Principle (`Pe <= 2`):** Proves strict discrete temperature bounds ($1512\,T_{\min} \le z \le 1512\,T_{\max}$) for advective–diffusive heat exchangers up to $|u| \le 2$ (in grid units $\Delta x / q$) while exact thermal energy conservation holds for all integers $u \in \mathbb{Z}$.
