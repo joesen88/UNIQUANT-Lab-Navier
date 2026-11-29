@@ -31,7 +31,7 @@ public def reynoldsNumber (U L ν : ℚ) : ℚ :=
 /-- Theorem 1: Positivity of `Re` and sub-critical laminar criterion
     `U * L < Re_crit * ν → reynoldsNumber U L ν < Re_crit` for `0 < U, L, ν`. -/
 public theorem reynolds_laminar_regime {U L ν Re_crit : ℚ}
-    (hU : 0 < U) (_hL : 0 < L) (hν : 0 < ν) (hsub : U * L < Re_crit * ν) :
+    (hU : 0 < U) (hL : 0 < L) (hν : 0 < ν) (hsub : U * L < Re_crit * ν) :
     0 < reynoldsNumber U L ν ∧ reynoldsNumber U L ν < Re_crit := by
   unfold reynoldsNumber
   have hnum : 0 < U * L := mul_pos hU hL
