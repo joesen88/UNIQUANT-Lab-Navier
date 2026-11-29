@@ -390,3 +390,7 @@ lake exe uniquant-cli 529
 ### 45–46. Gravitational Waves, BEC, Lasers, Wormholes, EPR & Quantum Duality (`Steps 261–270`)
 * **Steps 261–265 – Gravitational Waves, BEC, Einstein Lasers & Friedmann Expansion:** Proves quadrupole luminosity scaling, macroscopic Bose–Einstein condensation, stimulated-emission population inversion, and flat Friedmann expansion (`Step265`, `0 sorry`).
 * **Steps 266–270 – Einstein–Rosen Bridge, EPR Entanglement, Planck Quanta & de Broglie Duality:** Proves Einstein–Rosen throat regularity ($r \ge r_s$), EPR singlet anti-correlation ($s_A + s_B = 0$), discrete Planck oscillator energy steps, and de Broglie momentum–wavelength duality (`Step270`, `0 sorry`).
+
+### 45–47. Gravitational Waves, BEC, Wormholes, EPR & Quantum Information (`Steps 261–275`)
+* **Steps 261–270 – Gravitational Waves, BEC, Lasers, Wormholes, EPR & Planck Quanta:** Proves quadrupole luminosity scaling, Bose–Einstein condensation, laser population inversion, Friedmann expansion, Einstein–Rosen throat bounds, EPR singlet anti-correlation, and Planck energy steps (`Step270`, `0 sorry`).
+* **Steps 271–275 – No-Cloning, Heisenberg Uncertainty, Teleportation & 3-Qubit Error Correction:** Proves the bilinear no-cloning obstruction, Heisenberg uncertainty product positivity, Pauli-XZ teleportation involution, and 3-qubit majority-vote fault tolerance (`Step275`, `0 sorry`).
