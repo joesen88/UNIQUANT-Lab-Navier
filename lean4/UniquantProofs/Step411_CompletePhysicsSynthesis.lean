@@ -24,12 +24,10 @@ theorem uniquant_complete_linear_physics_master (z : ℕ) (Y1 Y2 A0 r d rho g Y0
     1 * 64 + 6 * 16 + 12 * 4 + 8 * 1 = (216 : ℕ) ∧
     N_D * pD - N_D * (pD - pS) = N_D * pS := by
   refine ⟨Step407.solar_day_and_ut_exact.1, Step407.water_density_and_cm_exact.1,
-          (Step409.ledger_1512_step_invariant z).1,
-          Step410.goldstein_kac_interface_energy Y1 Y2 hY,
+          (Step409.ledger_1512_step_invariant z).1, Step410.goldstein_kac_interface_energy Y1 Y2 hY,
           Step412.converging_column_area_contraction A0 r d hr,
           Step414.wave_net_power_flux_identity rho g Y0 ap am,
           Step415.richardson_second_order_extrapolation Q2 Q3,
-          Step416.d3q27_weights_sum_216,
-          Step417.subface_flat_surface_equilibrium N_D pD pS⟩
+          Step416.d3q27_weights_sum_216, Step417.subface_flat_surface_equilibrium N_D pD pS⟩
 
 end UniquantProofs.Step411
